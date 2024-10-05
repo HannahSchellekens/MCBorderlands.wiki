@@ -1,0 +1,14 @@
+Welcome to the MCBorderlands wiki!
+Here you will find loads of information regarding this plugin.
+
+## Quick Links
+- Installation
+- Loot tables
+- Unique weapon overview
+- Weapon stats
+
+## Contributing
+- Adding a new gun engine property
+- Adding a new unique weapon
+
+_Information will be added sometime in the future._
