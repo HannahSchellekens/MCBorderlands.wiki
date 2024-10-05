@@ -4,7 +4,7 @@ Here you will find loads of information regarding this plugin.
 ## Quick Links
 - Installation
 - Loot tables
-- Unique weapon overview
+- [Unique weapon overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Unique-weapon-overview)
 - Weapon stats
 
 ## Contributing
