@@ -1,1 +1,1 @@
-MCBorderlands created by Hannah Schellekens
+MCBorderlands Minecraft server plugin created by Hannah Schellekens
