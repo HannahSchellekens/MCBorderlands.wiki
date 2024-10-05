@@ -1,3 +1,11 @@
+## Navigation
+- [Pistols](#pistols)
+- [Shotguns](#shotguns)
+- [Assault Rifles](#assault-rifles)
+- [Snipers](#snipers)
+- [SMGs](#smgs)
+- [Rocket Launchers](#rocket-launchers)
+
 ## Pistols
 
 Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
