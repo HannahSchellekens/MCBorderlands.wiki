@@ -1,4 +1,6 @@
 ## Navigation
+Browser the list of 84 implemented unique weapons:
+
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
 - [Assault Rifles](#assault-rifles)
@@ -109,3 +111,14 @@ Tediore | Epic | Double Anarchy | I thought the HellFire was OP… | Fires 3 ext
 
 
 ## Rocket Launchers
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
+-- | -- | -- | -- | -- | -- | --
+Bandit | Legendary | Badaboom | Multi-kill. | Double pellet count. | +100% pellet count, -3% dmg, -25 acc | world drop
+Bandit | Rare | Roaster (incendiary) | Gonna cook someone today | High elemental chance and damage. Fixed "Toasty" prefix. Always   incendiary. | +50% elt chance, +50% elt dmg | world drop
+Bandit | Rare | Roaster (shock) | Toasty! | High elemental chance and damage. Fixed "Zappy" prefix. Always   shock. | +50% elt chance, +50% elt dmg | world drop
+Maliwan | Pearlescent | Avatar State | Everything changed when the Vault Hunters attacked. | Deals shock, corrosive, incendiary and explosive damage. DoTs stack. High   elemental duration and splash radius. | +1 mag, +1 ammo consumption, -15% dmg, +50% elt duration, +20% splash   radius | world drop
+Maliwan | Legendary | Pyrophobia | It's actually a fairly rational fear in this case. | Projectiles explode multiple times mid-flight at set time intervals   before impact. DoTs stack. Always incendiary. | +6% dmg, -10% reload speed, -10 proj speed | world drop
+Torgue | Rare | Creamer | non-dairy | Heals for 2% of damage dealt. Increased damage. Rockets explode and split   into two after a certain distance. | +20% dmg, -10 proj speed, +0.02 transfusion | world drop
+Torgue | Legendary | Nukem | Name Dropper. | Massive splash radius. Increased damage. Rockets arc more than usual. | +40% dmg, -30% fire rate, +1 ammo consumption, -20% mag, +300% gravity,   -10 proj speed, +150% splash radius | world drop
+Torgue | Rare | Twelve Pounder | Nec Pluribus Impar, Bitches. | Shoots cannonballs that bounce once. Increased damage, reload speed and   accuracy. Lower magazine, fire rate. | +35% dmg, -50% mag, -50% reload speed, -10% fire rate, +100% gravity,   +1.5 acc | world drop
+Vladof | Legendary | Mongol | The Horde will always return! | Fires a single large rocket that sporadically releases multiple smaller   rockets at random angles along its flight path. Consumes 2 ammo per shot. | +6% dmg, -50% fire rate, -1 mag, -15 proj speed, +1 ammo consumption | world drop
