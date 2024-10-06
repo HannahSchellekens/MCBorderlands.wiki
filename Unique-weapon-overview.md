@@ -90,6 +90,22 @@ Vladof | Legendary | Lyudmila | Man killer. | Bullets spawn 2 side pellets 120ms
 
 
 ## SMGs
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
+-- | -- | -- | -- | -- | -- | --
+Bandit | Epic | Bone Shredder | The Lead Wind Blows! | Fires 2 extra bullets at the cost of 2 ammo per shot. Reduced damage and   accuracy. | +2 pellets, +1 ammo consumption, -20% dmg, -15 acc | world drop
+Bandit | Legendary | Slagga | blagaga | High slag chance. Increased pellet count, fire rate, magazine and   elemental chance. Decreased damage and accuracy. Always slag. | +2 pellets, -40% dmg, -15 acc, +14% fire rate, +30% mag, +60% elt chance | world drop
+Dahl | Legendary | Emperor | You know… for him. | Bullets pierce targets. Increased damage and magazine size. Decreased   accuracy and fire rate. | +1 burst, +50% dmg, -2 acc, -20% fire rate, +40% mag | world drop
+Hyperion | Rare | Bane | in Spain, stays mainly on the plain. | Extremely high damage and larger magazine. You hear voices and move   slower when wielding this weapon. | +95% dmg, +50% mag, -8 acc | world drop
+Hyperion | Legendary | Bitch | yup. back. | Increased damage, magazine size and crit. | +15% dmg, +35% mag, +50% crit | world drop
+Hyperion | Rare | Commerce | I have a Soldier, a Siren, two Scooters and a Claptrap. | Bullets pierce targets. Always shock. | -13% reload speed, -5 proj speed, +5% dmg | world drop
+Maliwan | Epic | Bad Touch | When I'm good, I'm very good… | Heals for 2% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always corrosive. | +70% crit, -5% dmg | world drop
+Maliwan | Rare | Chulainn | Riastrad! | Fires slag and shock rounds. Applies slag to the wielder when shooting.   Deals 50% bonus splash damage. | -6% dmg, -12 acc, +20% fire rate, -10% reload speed, +30% mag, +70% elt   chance | world drop
+Maliwan | Epic | Crit | Slippery when wet. | Heals for 2.5% of damage dealt. Increased damage, crit, elemental damage,   magazine size. Has a 12% chance to drop the gun when reloading. Fixed   "Miss Moxxi's" prefix. Always shock. | +50% crit, +30% dmg, +15% elt dmg, +1.5 acc, -20% reload speed, +15% mag | world drop
+Maliwan | Legendary | Emptiness | Goin' around like a revolver, it's been decided how we lose | 1000% damage and guaranteed elemental proc for the last bullet in a clip.   Lower magazine size. | -40% mag | world drop
+Maliwan | Epic | Good Touch | …but when I'm bad, I'm better. | Heals for 2.5% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always incendiary. | +70% crit, -5% dmg, +15% elt dmg, -0.6 elt chance | world drop
+Maliwan | Legendary | HellFire | We don't need no water… | Bullets deal 50% bonus splash damage. Increased elemental, magazine,   accuracy, fire rate. DoTs stack. Always incendiary. | +5.25 elt chance, +15% mag, +1.5 acc, +10% elt dmg, +10% fire rate | world drop
+Tediore | Rare | Anarchy | This gun has no red text. | Fires 1 extra bullet with larger spread. Always non-elemental. | -4% dmg, +1 pellet, -20 acc, +30% mag | world drop
+Tediore | Epic | Double Anarchy | I thought the HellFire was OP… | Fires 3 extra bullets with larger spread. Consumes 2 ammo per shot.   Always non-elemental. | -22% dmg, +3 pellets, +1 ammo consumption, -27.5 acc, +50% mag | world drop
 
 
 ## Rocket Launchers
