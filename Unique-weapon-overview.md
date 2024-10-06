@@ -59,8 +59,34 @@ Torgue | Legendary | Flakker | Flak the world. | Fires several invisible project
 
 ## Assault Rifles
 
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
+-- | -- | -- | -- | -- | -- | --
+Bandit | Rare | CHOPPER | Get to it. | Massive magazine size. Continuously shoots with only one press of the   trigger. Extremely fast fire rate and low accuracy. | +790% mag, +3 pellets, +3 ammo consumption, +20% fire rate, 0.9995 recoil | world drop
+Dahl | Rare | Scorpio | Say not in grief: "He is no more." but live in thankfulness   that he was. | Increased magazine size. Has a 15% chance of firing an extra shot. | +2% dmg, +1 burst, +0.002 recoil, +25% mag | world drop
+Dahl | Legendary | Veruc | I want that rifle, Daddy! | Fires 3 projectiles at the cost of 2 bullets in a horizontally linear   spread. Fires a five-round horizontal burst, but each group gets   progressively tighter towards the center bullet. | +25% dmg, +2.4 acc, +35% mag | world drop
+Jakobs | Rare | Damned Cowboy | Speak Softly. Carry This. | High damage and crit, lower fire rate. | +65% dmg, +55% crit, -50% fire rate, +2.5 acc | world drop
+Jakobs | Legendary | Hammer Buster | Gar! Gorarr! My dad's a scientist! GWARRRR!!!! | High crit and damage. | +65% crit, +60% dmg | world drop
+Jakobs | Rare | Stinkpot | We're pirates. We don't follow the rules | Does only splash damage. Projectiles bounce and look like llama spit.   Always corrosive. | +1 bounce, +12% dmg | world drop
+Jakobs | Rare | Stomper | Oh, sorry, was that your head? | Lower damage, higher crit. | -10% dmg, +50% crit | world drop
+Torgue | Rare | Boom Puppy | Boom! Boom! Boom! BOOM! BOOOM!!!! GOOD DOGGY!!! | Shoots piercing grenades that bounce 6 times and deal splash damage every   bounce. Fixed "Tiny Tina's" prefix. | -17% fire rate, -2 ammo consumption, +125% splash radius, -65% proj   speed, +250% gravity | world drop
+Vladof | Rare | Hail | What play thing can you offer me today? | Projectiles ascend before falling in an arc. After a certain distance,   bullets will split in two. Heals for 3% of damage dealt. High crit damage.   80% elemental splash damage. | +30% dmg, +0.03 transfusion, +150% crit, +20% mag, +4 acc, -50% proj   speed, +300% gravity | world drop
+Vladof | Legendary | Shredifier | Speed Kills. | High fire rate and magazine size. Fire rate ramps up after firing for a   while. | +3% dmg, +5 acc, +20% fire rate, +45% mag | world drop
 
 ## Snipers
+
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
+-- | -- | -- | -- | -- | -- | --
+Dahl | Legendary | Pitchfork | Mainstream'd! | Fires 5 shots in a horizontal line. Increased accuracy and magazine size. | +1 ammo consumption, +50% mag, +1.2 acc, -20% dmg, -1 burst | world drop
+Dahl | Rare | Sloth | Yeah, booze'll do that to ya…. | High damage, low projectile speed. | +70% dmg, -50% proj speed, -50% gravity, +0.2 acc | world drop
+Hyperion | Legendary | Longbow | Ceci n'est pas une sniper rifle! | Increased damage, accuracy, elemental chance, crit and fire rate. Lower   projectile speed. | +45% dmg, +1.5 acc, +0.45 elt chance, +50% crit, +100% fire rate, -50%   proj speed | world drop
+Hyperion | Legendary | Patience | Most people overestimate what they can do in one year, and underestimate   what they can do in ten years. | Shoots awfully slow bullets dealing absurd amounts of damage. Lower fire   rate. | +1000% dmg, 0 gravity, 0.25 fire rate, 3 bullet speed, 100 accuracy. | world drop
+Jakobs | Legendary | Amigo Sincero | A true friend can penetrate any barrier. | Extremely high damage. Damage ignores armour. Low fire rate. | -50% fire rate, +150% dmg | world drop
+Jakobs | Rare | Buffalo | Bison Bison had had had had had. Bison Bison Bison shi shi shi. | Increased damage, decreased fire rate. | -0.7 acc, +50% dmg, -50% fire rate | world drop
+Jakobs | Rare | Cobra | Found out about this, I was like, "DAAAMN, I'm bringing that gun   BACK!" | Does 80% bonus explosive splash damage. Increased damage. | -60% fire rate, +26.5% dmg | world drop
+Jakobs | Legendary | Skullmasher | Makes your brain hurt. | Shoots 5 pellets with lower accuracy. | -65% dmg, +4 pellets, -8% accuracy | world drop
+Maliwan | Rare | Chère-Amie | Je suis enchante, Ou est le bibliotheque? | Heals for 15% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. | +0.15 transfusion, +20% crit | world drop
+Maliwan | Legendary | Volcano | Pele humbly requests a sarifice, if it's not too much trouble. | Deals 100% bonus splash damage instead of 50%. Large splash radius.   Longer elemental duration. DoTs stack. Always incendiary. | +3% dmg, +250% splash radius, +30% elt dmg, +50% elt duration. | world drop
+Vladof | Legendary | Lyudmila | Man killer. | Bullets spawn 2 side pellets 120ms after having been fired. Side pellets deal 75% damage. | +8% dmg, +15 acc, +25% crit, +0.001 recoil | world drop
 
 
 ## SMGs
