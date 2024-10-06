@@ -7,6 +7,7 @@ Here you will find loads of information regarding this plugin.
 - [Unique weapon overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Unique-weapon-overview)
 - [Storage Deck Upgrades (SDUs), ammo capacity](https://github.com/HannahSchellekens/MCBorderlands/wiki/Storage-Deck-Upgrades)
 - [Weapon base stats](https://github.com/HannahSchellekens/MCBorderlands/wiki/Weapon-base-stats)
+- [Weapon names](https://github.com/HannahSchellekens/MCBorderlands/wiki/Weapon-names)
 
 ## Contributing
 - Adding a new gun engine property
