@@ -1,4 +1,3 @@
-## Navigation
 Browse the list of 84 implemented unique weapons:
 
 - [Pistols](#pistols)
