@@ -41,6 +41,21 @@ Vladof | Legendary | Stinger | It's like butter, baby. | Bullets bounce once, ha
 
 ## Shotguns
 
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
+-- | -- | -- | -- | -- | -- | --
+Bandit | Rare | Boganella | Rack off ya dag! | Increased stats. Unique voice module. | +10% dmg, +2 mag, +10% fire rate, +10% acc, +2 pellets | world drop
+Bandit | Rare | Dog | Because one barrel ain't enough, and two is too few. | Increased stats. Barks when shooting. Fixed "Thre" prefix. | +3.5% dmg, +40% fire rate, +25% mag | world drop
+Bandit | Rare | RokSalt | Don't retreat. Instead, reload! | Increased stats. Fast reload speed. | +6% dmg, +1 pellet, +30% acc, +20% fire rate, -40% reload time. | world drop
+Bandit | Legendary | Sledge's Shotgun | The Legend Lives | Fires a burst of two shots per trigger pull, with a long delay between   each burst. +2 projectile count. Targets get knocked back. | +2 pellet, -8% dmg, +0.002 recoil | world drop
+Hyperion | Pearlescent | Butcher | Fresh meat! | Greatly increased fire rate. Each time it is fired, there is a random   chance (50%) for the magazine to be refilled with a random amount of   ammunition (0-3). Consumes 1 ammo per shot. | +100% acc, +150% fire rate, +2 mag | world drop
+Hyperion | Rare | Heart Breaker | I don't want to set the world on fire… | Heals for 2% of damage dealt. Fixed pellet count of 10 and heart shaped   pattern (not yet implemented). Fixed "Miss Moxxi's" prefix. Always   Incendiary. | +0.02 transfusion, +50% crit, -8% dmg | world drop
+Hyperion | Legendary | Overcompensator | You can either surf, or you can fight! | High accuracy, fire rate and magazine size. Each time it is fired, there   is a random chance (40%) for the magazine to be refilled with a random amount   of ammunition (0-3). Consumes 1 ammo per shot. Unique voice module. | +100% acc, +100% fire rate, +1 mag | world drop
+Jakobs | Rare | Hydra | Five heads of Death! | Very high pellet count spread in forms of five groupings in a horizontal   line. High base damage. | +20% dmg | world drop
+Jakobs | Rare | Orphan Maker | Makes Orphans. Often. (Curse of the Nefarious Backlash!) | Extremely high damage. Fixed pellet count of 2. Shots deal 5% recoil   damage to the user. Fixed "Captain Blade's" prefix. | -0.05 transfusion, +480% dmg, -20% reload speed, +50%  acc | world drop
+Jakobs | Legendary | Striker | Fandir? Thirteen. | Increased stats. | +50% crit, +6% dmg, +50% acc, +1 mag | world drop
+Tediore | Rare | Blockhead | Also try Borderlands! | Shoots 9 pellets in a square pattern that deal 100% splash damage.   Bullets bounce twice. Always Incendiary. | +2 bounces, -60% proj speed, -60% gravity | world drop
+Torgue | Legendary | Flakker | Flak the world. | Fires several invisible projectiles that detonate shortly after that   cause 4 explosions each. | +170% dmg, +200% splash radius, -50% fire rate, -70% proj speed, -60%   acc, +20% reload speed | world drop
+
 
 ## Assault Rifles
 
