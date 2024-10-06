@@ -18,3 +18,13 @@ You can upgrade SDUs by surrounding them with 8 mineral blocks in a crafting gri
 
 SDUs use customized leather horse armour items.
 
+## Crafting
+
+You can upgrade your SDU by crafting upgrades.
+* Uncommon to Rare: surround an Uncommon SDU with gold blocks.
+* Rare to Epic: surround a Rare SDU with emerald blocks.
+* Epic to Legendary: surround an Epic SDU with diamond blocks.
+* Legendary to Pearlescent: surround a Legendary SDU with netherite blocks.
+
+![image](https://github.com/user-attachments/assets/c9b23032-2a04-4845-977e-714a8b736836)
+
