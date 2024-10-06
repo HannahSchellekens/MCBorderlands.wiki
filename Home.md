@@ -5,7 +5,7 @@ Here you will find loads of information regarding this plugin.
 - Installation
 - Loot tables
 - [Unique weapon overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Unique-weapon-overview)
-- Storage Deck Upgrades (SDUs)
+- [Storage Deck Upgrades (SDUs), ammo capacity](https://github.com/HannahSchellekens/MCBorderlands/wiki/Storage-Deck-Upgrades)
 - Weapon stats
 
 ## Contributing
