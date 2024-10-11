@@ -11,7 +11,8 @@ Browse the list of 84 implemented unique weapons:
 
 Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
 -- | -- | -- | -- | -- | -- | --
-Bandit | Legendary | Gub | Abt Natural | High damage and magazine. Always Corrosive. | +50% dmg, -10 proj speed, +0.8 acc, +50% mag | world drop
+Bandit | Legendary | Gub | Abt Natural | Increased damage, magazine and accuracy. Always Corrosive. | +50% dmg, -10 proj speed, +0.8 acc, +50% mag | world drop
+Bandit | Legendary | Zim | Would you like to know more? | Increased damage, magazine and accuracy. Always Cryo. | +50% dmg, -10 proj speed, +0.8 acc, +50% mag | world drop
 Bandit | Rare | Tinderbox | Good for starting fires. | High elemental chance. Fixed "Flynt's" prefix. | +50% gravity, +1 ammo consumption, -15% dmg, +100% elt chance, -22% fire   rate | world drop
 Dahl | Legendary | Hector's Paradise | The whip at the New Pandoran's backs. | Bullets deal 80% splash damage. Always Shock. Always bladed. | +1 burst, -3% dmg, -8.3 acc, +25% elt chance | world drop
 Dahl | Legendary | Hornet | Fear the swarm! | Bullets deal 80% splash damage. Always Corrosive. | +1 burst, -3% dmg, -8.3 acc, +25% elt chance | world drop
@@ -103,6 +104,7 @@ Maliwan | Epic | Bad Touch | When I'm good, I'm very good… | Heals for 2% of d
 Maliwan | Rare | Chulainn | Riastrad! | Fires slag and shock rounds. Applies slag to the wielder when shooting.   Deals 50% bonus splash damage. | -6% dmg, -12 acc, +20% fire rate, -10% reload speed, +30% mag, +70% elt   chance | world drop
 Maliwan | Epic | Crit | Slippery when wet. | Heals for 2.5% of damage dealt. Increased damage, crit, elemental damage,   magazine size. Has a 12% chance to drop the gun when reloading. Fixed   "Miss Moxxi's" prefix. Always shock. | +50% crit, +30% dmg, +15% elt dmg, +1.5 acc, -20% reload speed, +15% mag | world drop
 Maliwan | Legendary | Emptiness | Goin' around like a revolver, it's been decided how we lose | 1000% damage and guaranteed elemental proc for the last bullet in a clip.   Lower magazine size. | -40% mag | world drop
+Maliwan | Legendary | Endothermic Blaster | Sorry! Sorry, I'm sorry. Sorry. | Flamethrower that pierces targets with high fire rate and damage. Alt fire when crouching shoots high damage icicles (+250%) for 5 ammo with perfect accuracy, +150% bonus crit damage and a 0.8 second windup time. Always cryo. | -2.5 acc, +30% fire rate, +60% dmg, +20% mag, +20% elt chance | world drop
 Maliwan | Epic | Good Touch | …but when I'm bad, I'm better. | Heals for 2.5% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always incendiary. | +70% crit, -5% dmg, +15% elt dmg, -0.6 elt chance | world drop
 Maliwan | Legendary | HellFire | We don't need no water… | Bullets deal 50% bonus splash damage. Increased elemental, magazine,   accuracy, fire rate. DoTs stack. Always incendiary. | +5.25 elt chance, +15% mag, +1.5 acc, +10% elt dmg, +10% fire rate | world drop
 Tediore | Rare | Anarchy | This gun has no red text. | Fires 1 extra bullet with larger spread. Always non-elemental. | -4% dmg, +1 pellet, -20 acc, +30% mag | world drop
