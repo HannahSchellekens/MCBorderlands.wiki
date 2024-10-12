@@ -1,4 +1,4 @@
-Browse the list of 91 implemented unique weapons:
+Browse the list of 94 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -37,10 +37,10 @@ Maliwan | Legendary | Hellshock | I had not thought death had undone so many. | 
 Maliwan | Rare | Rubi | Whenever I'm caught between two evils, I take the one I've never tried. | Heals for 12% of damage dealt. Fixed "Miss Moxxi's" prefix. | +0.12 transfusion, -5% dmg | world drop
 Maliwan | Legendary | Thunderball Fists | I can have such a thing? | Shots produce electrical orbs that flare upward and detonate. Always   shock. | +10% dmg, +30% mag, +6% elt dmg, +50% elt duration, +15% elt chance | world drop
 Maliwan | Rare | Wanderlust | You never know until you go. | Extremely low accuracy. Fired projectiles home onto enemies and explode   while bouncing off solid surfaces. | +30% mag, -60% proj speed, +20% elt chance, 5 homing distance, 50 homing   radius, 2 bounces | world drop
-Tediore | Legendary | Gun Gun | Gun Gunner gunned a gun of gunned guns. | Very fast reload, fixed magazine of 1, higher damage. | +30% dmg | world drop
+Tediore | Legendary | Gun Gun | Gun Gunner gunned a gun of gunned guns. | Very fast reload, fixed magazine of 1, higher damage. Reloads deal +100% splash damage and have +50% splash radius. | +30% dmg | world drop
 Torgue | Rare | Pocket Rocket | Did you ever have the feeling… | Deals 50% extra splash damage, higher damage. | +1 ammo consumption, +5 proj speed, +25% mag size, +30% dmg | world drop
 Torgue | Legendary | Unkempt Harold | Did I fire six, shots, or only five? Three? Seven. Whatever. | Shoots 3 pellets with the 2 side pellets spawning both another side   pellet after 0.25 sec. | +2 pellet, +2 ammo consumption, +1 mag, -25 proj speed | world drop
-Vladof | Legendary | Infinity | It's closer than you think! (no it isn't) | Shots do not consume ammo. Shoots in an infinity symbol pattern. | -20% fire rate | world drop
+Vladof | Legendary | Infinity | It's closer than you think! (no it isn't) | Shots do not consume ammo. Shoots in an infinity symbol pattern. | -10% fire rate, +10% dmg | world drop
 Vladof | Legendary | Stinger | It's like butter, baby. | Bullets bounce once, has a 20% chance of splitting into 2 bullets after   bouncing. | -20% fire rate, +1.5 acc | world drop
 
 ## Shotguns
@@ -53,7 +53,7 @@ Bandit | Rare | RokSalt | Don't retreat. Instead, reload! | Increased stats. Fas
 Bandit | Legendary | Sledge's Shotgun | The Legend Lives | Fires a burst of two shots per trigger pull, with a long delay between   each burst. +2 projectile count. Targets get knocked back. | +2 pellet, -8% dmg, +0.002 recoil | world drop
 Hyperion | Rare | Bullpup | One bad pup! | High magazine size. Increased accuracy, fire rate and reload speed. Bonus 50% crit damage. | +20% mag, +50% crit, +2 accuracy, +10% fire rate, +10% reload | world drop
 Hyperion | Pearlescent | Butcher | Fresh meat! | Greatly increased fire rate. Each time it is fired, there is a random   chance (50%) for the magazine to be refilled with a random amount of   ammunition (1-4). Consumes 1 ammo per shot. | +100% acc, +150% fire rate, +2 mag | world drop
-Hyperion | Rare | Heart Breaker | I don't want to set the world on fire… | Heals for 2% of damage dealt. Fixed pellet count of 10 and heart shaped   pattern (not yet implemented). Fixed "Miss Moxxi's" prefix. Always   Incendiary. | +0.02 transfusion, +50% crit, -8% dmg | world drop
+Hyperion | Rare | Heart Breaker | I don't want to set the world on fire… | Heals for 2% of damage dealt. Fixed pellet count of 10 and heart shaped   pattern. Fixed "Miss Moxxi's" prefix. Always Incendiary. | +0.02 transfusion, +50% crit, -8% dmg | world drop
 Hyperion | Legendary | Overcompensator | You can either surf, or you can fight! | High accuracy, fire rate and magazine size. Each time it is fired, there   is a random chance (40%) for the magazine to be refilled with a random amount of ammunition (0-3). Consumes 1 ammo per shot. Unique voice module. | +100% acc, +100% fire rate, +1 mag | world drop
 Jakobs | Rare | Boomacorn | Always, I want to be with you. | Shoots 5 pellets with a random element dealing 100% splash damage. High damage. Fixed pellet count, magazine size and reload speed. Consumes 2 ammo per shot. Fixed parts. Neighs when shooting. | +50% dmg, +2.5 acc, 5 pellets, 2 ammo consumption, 2 mag, 2.3 reload speed | world drop
 Jakobs | Rare | Hydra | Five heads of Death! | Very high pellet count spread in forms of five groupings in a horizontal   line. High base damage. | +20% dmg | world drop
