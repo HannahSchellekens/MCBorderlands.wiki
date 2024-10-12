@@ -76,6 +76,7 @@ Jakobs | Rare | Stinkpot | We're pirates. We don't follow the rules | Does only 
 Jakobs | Rare | Stomper | Oh, sorry, was that your head? | Lower damage, higher crit. | -10% dmg, +50% crit | world drop
 Torgue | Rare | Boom Puppy | Boom! Boom! Boom! BOOM! BOOOM!!!! GOOD DOGGY!!! | Shoots piercing grenades that bounce 6 times and deal splash damage every   bounce. Fixed "Tiny Tina's" prefix. | -17% fire rate, -2 ammo consumption, +125% splash radius, -65% proj   speed, +250% gravity | world drop
 Vladof | Rare | Hail | What play thing can you offer me today? | Projectiles ascend before falling in an arc. After a certain distance,   bullets will split in two. Heals for 3% of damage dealt. High crit damage.   80% elemental splash damage. | +30% dmg, +0.03 transfusion, +150% crit, +20% mag, +4 acc, -50% proj   speed, +300% gravity | world drop
+Vladof | Rare | Ice Scream | Winter is numbing. | Spinigun with higher freeze chance and slightly increased magazine size. Always cryo. Plays a song while firing. | +20% elt chance, +3 mag | world drop
 Vladof | Legendary | Shredifier | Speed Kills. | High fire rate and magazine size. Fire rate ramps up after firing for a   while. | +3% dmg, +5 acc, +20% fire rate, +45% mag | world drop
 
 ## Snipers
@@ -90,6 +91,7 @@ Hyperion | Legendary | Patience | Most people overestimate what they can do in o
 Jakobs | Legendary | Amigo Sincero | A true friend can penetrate any barrier. | Extremely high damage. Damage ignores armour. Low fire rate. | -50% fire rate, +150% dmg | world drop
 Jakobs | Rare | Buffalo | Bison Bison had had had had had. Bison Bison Bison shi shi shi. | Increased damage, decreased fire rate. | -0.7 acc, +50% dmg, -50% fire rate | world drop
 Jakobs | Rare | Cobra | Found out about this, I was like, "DAAAMN, I'm bringing that gun   BACK!" | Does 80% bonus explosive splash damage. Increased damage. | -60% fire rate, +26.5% dmg | world drop
+Jakobs | Rare | Plunkett | Make sure they know the first one wasn't an accident. | Critical hits remove bullets directly from your backpack instead of the weapon's magazine. Effect is provided by the grip. | | world drop
 Jakobs | Legendary | Skullmasher | Makes your brain hurt. | Shoots 5 pellets with lower accuracy. | -65% dmg, +4 pellets, -8% accuracy | world drop
 Maliwan | Rare | Chère-Amie | Je suis enchante, Ou est le bibliotheque? | Heals for 15% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. | +0.15 transfusion, +20% crit | world drop
 Maliwan | Legendary | Volcano | Pele humbly requests a sarifice, if it's not too much trouble. | Deals 100% bonus splash damage instead of 50%. Large splash radius.   Longer elemental duration. DoTs stack. Always incendiary. | +3% dmg, +250% splash radius, +30% elt dmg, +50% elt duration. | world drop
@@ -123,6 +125,7 @@ Bandit | Legendary | Badaboom | Multi-kill. | Double pellet count. | +100% pelle
 Bandit | Rare | Roaster (incendiary) | Gonna cook someone today | High elemental chance and damage. Fixed "Toasty" prefix. Always   incendiary. | +50% elt chance, +50% elt dmg | world drop
 Bandit | Rare | Roaster (shock) | Toasty! | High elemental chance and damage. Fixed "Zappy" prefix. Always   shock. | +50% elt chance, +50% elt dmg | world drop
 Maliwan | Pearlescent | Avatar State | Everything changed when the Vault Hunters attacked. | Deals shock, corrosive, incendiary and explosive damage. DoTs stack. High   elemental duration and splash radius. | +1 mag, +1 ammo consumption, -15% dmg, +50% elt duration, +20% splash   radius | world drop
+Maliwan | Legendary | Cryophobia | No argument here. | Projectiles explode multiple times mid-flight at set time intervals before impact. DoTs stack. Always cryo. | +6% dmg, -10% reload speed, -10 proj speed | world drop
 Maliwan | Legendary | Pyrophobia | It's actually a fairly rational fear in this case. | Projectiles explode multiple times mid-flight at set time intervals   before impact. DoTs stack. Always incendiary. | +6% dmg, -10% reload speed, -10 proj speed | world drop
 Torgue | Rare | Creamer | non-dairy | Heals for 2% of damage dealt. Increased damage. Rockets explode and split   into two after a certain distance. | +20% dmg, -10 proj speed, +0.02 transfusion | world drop
 Torgue | Legendary | Nukem | Name Dropper. | Massive splash radius. Increased damage. Rockets arc more than usual. | +40% dmg, -30% fire rate, +1 ammo consumption, -20% mag, +300% gravity,   -10 proj speed, +150% splash radius | world drop
