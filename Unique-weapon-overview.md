@@ -1,4 +1,4 @@
-Browse the list of 86 implemented unique weapons:
+Browse the list of 91 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -21,6 +21,7 @@ Dahl | Rare | Teapot | Havin' a tea Partay, drinkin' mah Teeea! | Bullets deal 8
 Hyperion | Rare | Fibber (crit) | Would I lie to you? | Very high crit. Low projectile speed. Bullets bounce. | +20% dmg, +5 bounces, +700% crit, -45% proj speed, +320% gravity | world drop
 Hyperion | Rare | Fibber (ricochet) | Would I lie to you? | Bullets split into 8 children after bounce in fixed  pattern. | -20% dmg, +1 bounce | world drop
 Hyperion | Rare | Fibber (shotgun) | Would I lie to you? | Slow shotgun pistol. | -30% dmg, +7 pellets, +1 ammo consumption, /3.5 proj speed, /3 gravity,   -50% fire rate | world drop
+Hyperion | Epic | Globber | Lob those globs! | Increased damage and elemental effect chance, decreased fire rate. Projectiles travel in a low parabolic arc and will bounce thrice off of surfaces. | +8% dmg, -0.3 acc, -20% fire rate, -2 mag, +100% elt chance, -70% proj speed, +100% gravity | world drop
 Hyperion | Rare | Gwen's Head | Thinking outside the box. | Fixed burst count of 7 with 1 tick delay. Bonus crit modifier. Fixed   Tediore grip. | +37.5% crit, +40% mag, +20% dmg, +0.5 acc | world drop
 Hyperion | Rare | Lady Finger | Omnia vincit amor | 100% extra crit damage, slightly higher damage. | +100% crit, +1.5 acc, +10% dmg | world drop
 Hyperion | Rare | Lady Fist | Love is a Lady Finger. True love is a Lady Fist. | 800% extra crit damage, lower base damage. | +800% crit, -25% dmg, +3 mag | world drop
@@ -28,6 +29,7 @@ Hyperion | Legendary | Logan's Gun | Gun, Gunner! | Deals 100% splash damage, ca
 Jakobs | Rare | Greed | Thief. | Gives a speed boost when shooting. Always incendiary. | +7 ticks reload, -1.8 acc, +50% elt chance | world drop
 Jakobs | Rare | Judge | I am free now. | 30% extra crit damage. | +30% crit | world drop
 Jakobs | Rare | Law | De Da. | Deals 6 more melee damage. | +6 melee | world drop
+Jakobs | Legendary | Luck Cannon | Better lucky than good! | High damage. Increased accuracy and reload speed. Shots have a 10%-60% chance to explode for +300% damage. Chance is based on range 1m-30m. Fixed magazine size of 1. | +60% dmg, +1.5 acc, +10% reload speed | world drop
 Jakobs | Legendary | Maggie | Monty's wife don't take no guff. | Masher with 6 projectiles and lower base damage. | +5 pellets, -6 acc, -40% dmg, -0.007 recoil, -33% mag | world drop
 Jakobs | Rare | Rex | Basically, it's a big gun. | Very high base damage, bonus crit damage. Fixed fire rate of 0.8. | +120% dmg, +40% crit, +0.6 acc, +30% reload speed | world drop
 Maliwan | Legendary | Defiler | Give Sick | High damage, crit and elemental. DoTs stack. Always corrosive. | +32% dmg, +100% crit, /1.8 mag, +0.05 elt chance, +10% elt dmg, +50%   splash radius | world drop
