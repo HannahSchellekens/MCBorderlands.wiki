@@ -1,4 +1,4 @@
-Browse the list of 94 implemented unique weapons:
+Browse the list of 95 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -127,6 +127,7 @@ Bandit | Rare | Roaster (shock) | Toasty! | High elemental chance and damage. Fi
 Maliwan | Pearlescent | Avatar State | Everything changed when the Vault Hunters attacked. | Deals shock, corrosive, incendiary and explosive damage. DoTs stack. High   elemental duration and splash radius. | +1 mag, +1 ammo consumption, -15% dmg, +50% elt duration, +20% splash   radius | world drop
 Maliwan | Legendary | Cryophobia | No argument here. | Projectiles explode multiple times mid-flight at set time intervals before impact. DoTs stack. Always cryo. | +6% dmg, -10% reload speed, -10 proj speed | world drop
 Maliwan | Legendary | Pyrophobia | It's actually a fairly rational fear in this case. | Projectiles explode multiple times mid-flight at set time intervals   before impact. DoTs stack. Always incendiary. | +6% dmg, -10% reload speed, -10 proj speed | world drop
+Torgue | Rare | ANGRY BIRD | You can put wings on a pig, but you don't make it an eagle. | Shoots two explosive chicken. Increased splash radius. | -40% dmg, +1 pellet, +10% splash radius | world drop
 Torgue | Rare | Creamer | non-dairy | Heals for 2% of damage dealt. Increased damage. Rockets explode and split   into two after a certain distance. | +20% dmg, -10 proj speed, +0.02 transfusion | world drop
 Torgue | Legendary | Nukem | Name Dropper. | Massive splash radius. Increased damage. Rockets arc more than usual. | +40% dmg, -30% fire rate, +1 ammo consumption, -20% mag, +300% gravity,   -10 proj speed, +150% splash radius | world drop
 Torgue | Rare | Twelve Pounder | Nec Pluribus Impar, Bitches. | Shoots cannonballs that bounce once. Increased damage, reload speed and   accuracy. Lower magazine, fire rate. | +35% dmg, -50% mag, -50% reload speed, -10% fire rate, +100% gravity,   +1.5 acc | world drop
