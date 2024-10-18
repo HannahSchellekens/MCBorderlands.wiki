@@ -1,4 +1,4 @@
-Browse the list of 97 implemented unique weapons:
+Browse the list of 98 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -32,6 +32,7 @@ Jakobs | Rare | Law | De Da. | Deals 6 more melee damage. | +6 melee | world dro
 Jakobs | Legendary | Luck Cannon | Better lucky than good! | High damage. Increased accuracy and reload speed. Shots have a 10%-60% chance to explode for +300% damage. Chance is based on range 1m-30m. Fixed magazine size of 1. | +60% dmg, +1.5 acc, +10% reload speed | world drop
 Jakobs | Legendary | Maggie | Monty's wife don't take no guff. | Masher with 6 projectiles and lower base damage. | +5 pellets, -6 acc, -40% dmg, -0.007 recoil, -33% mag | world drop
 Jakobs | Rare | Rex | Basically, it's a big gun. | Very high base damage, bonus crit damage. Fixed fire rate of 0.8. | +120% dmg, +40% crit, +0.6 acc, +30% reload speed | world drop
+Jakobs | Pearlescent | Unforgiven | It's a helluva thing... | High damage and +75% bonus crit. | +35% dmg, +75% crit, +0.01 acc | world drop
 Maliwan | Legendary | Defiler | Give Sick | High damage, crit and elemental. DoTs stack. Always corrosive. | +32% dmg, +100% crit, /1.8 mag, +0.05 elt chance, +10% elt dmg, +50%   splash radius | world drop
 Maliwan | Legendary | Hellshock | I had not thought death had undone so many. | Bullets switch between shock and incendiary after bouncing. Shoots 2   bullets for the cost of 1. Always Incendiary. | +1 pellet, +80% mag, -5% acc | world drop
 Maliwan | Rare | Rubi | Whenever I'm caught between two evils, I take the one I've never tried. | Heals for 12% of damage dealt. Fixed "Miss Moxxi's" prefix. | +0.12 transfusion, -5% dmg | world drop
