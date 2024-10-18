@@ -1,4 +1,4 @@
-Browse the list of 96 implemented unique weapons:
+Browse the list of 97 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -132,4 +132,5 @@ Torgue | Rare | ANGRY BIRD | You can put wings on a pig, but you don't make it a
 Torgue | Rare | Creamer | non-dairy | Heals for 2% of damage dealt. Increased damage. Rockets explode and split   into two after a certain distance. | +20% dmg, -10 proj speed, +0.02 transfusion | world drop
 Torgue | Legendary | Nukem | Name Dropper. | Massive splash radius. Increased damage. Rockets arc more than usual. | +40% dmg, -30% fire rate, +1 ammo consumption, -20% mag, +300% gravity,   -10 proj speed, +150% splash radius | world drop
 Torgue | Rare | Twelve Pounder | Nec Pluribus Impar, Bitches. | Shoots cannonballs that bounce once. Increased damage, reload speed and   accuracy. Lower magazine, fire rate. | +35% dmg, -50% mag, -50% reload speed, -10% fire rate, +100% gravity,   +1.5 acc | world drop
+Vladof | Legendary | Barrage | Justice rains from above | Shoots tracker rockets. When it hits close to a target, then it shoots 20 homing missiles to the target for 10% damage each. | -38% mag, +10% reload speed, +1 ammo consumption, 100% acc, 0.5 fire rate | world drop
 Vladof | Legendary | Mongol | The Horde will always return! | Fires a single large rocket that sporadically releases multiple smaller   rockets at random angles along its flight path. Consumes 2 ammo per shot. | +6% dmg, -50% fire rate, -1 mag, -15 proj speed, +1 ammo consumption | world drop
