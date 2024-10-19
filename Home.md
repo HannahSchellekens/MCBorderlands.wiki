@@ -5,13 +5,22 @@ Here you will find loads of information regarding this plugin.
 - Installation
 - Commands and permissions
 - Loot tables
-- [Unique weapon overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Unique-weapon-overview)
+- Manufacturers
 - [Storage Deck Upgrades (SDUs), ammo capacity](https://github.com/HannahSchellekens/MCBorderlands/wiki/Storage-Deck-Upgrades)
+- [Unique weapon overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Unique-weapon-overview)
 - [Weapon base stats](https://github.com/HannahSchellekens/MCBorderlands/wiki/Weapon-base-stats)
+- Weapon generator
 - [Weapon names](https://github.com/HannahSchellekens/MCBorderlands/wiki/Weapon-names)
+- Weapon properties
 
 ## Contributing
 - Adding a new gun engine property
+- Adding a new named enemy
 - Adding a new unique weapon
+- Code architecture
+- Package overview
 
-_Information will be added sometime in the future._
+## Showcase
+- Highlight reel of gun effects
+
+_Wiki is currently being updated._
