@@ -2,7 +2,7 @@ Welcome to the MCBorderlands wiki!
 Here you will find loads of information regarding this plugin.
 
 ## Quick Links
-- Installation
+- Installation and downloads
 - Commands and permissions
 - Loot tables
 - Manufacturers
