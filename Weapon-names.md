@@ -92,7 +92,7 @@ TEDIORE | Perma-Sharp | Guaranteed | Hefty | Brisk | Quality | Refil
 
 
 ## Assault Rifles
-Manufacturer | Barrel |   |   |   |   |  
+Manufacturer | Barrel |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --
   | ATLAS | BANDIT | DAHL | JAKOBS | TORGUE | VLADOF | VLADOF_MINIGUN
 ATLAS | V-System | B-System | V-System | Q-System | Q-System | N-System | B.R.R.-System
