@@ -142,6 +142,7 @@ MALIWAN | Preternatural | Precipitating | Pyroclastic | Parelectronomic | Paraqu
 ## Elemental prefix
  Manufacturer | PHYSICAL | EXPLOSIVE | INCENDIARY | SHOCK | CORROSIVE | SLAG
 -- | -- | -- | -- | -- | -- | --
+ATLAS |   | DDOS | Overclocked | High Voltage | Goto | Backdoor | Coolant
 MALIWAN | Preternatural | Reverberating | Inflammatory | Electrified | Trenchant | Scoria
 DAHL |   | Explosive | Incendiary | Sapping | Corrosive | Amp
 HYPERION |   | Volatile | Hot Button | Ehergizing | Base | Amplified
