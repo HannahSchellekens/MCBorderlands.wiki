@@ -6,7 +6,7 @@ Here you will find loads of information regarding this plugin.
 - Commands and permissions
 - Loot tables
 - Manufacturers
-- [Storage Deck Upgrades (SDUs), ammo capacity](https://github.com/HannahSchellekens/MCBorderlands/wiki/Storage-Deck-Upgrades)
+- [Storage Deck Upgrades (SDUs) and ammo capacity](https://github.com/HannahSchellekens/MCBorderlands/wiki/Storage-Deck-Upgrades)
 - [Unique weapon overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Unique-weapon-overview)
 - [Weapon base stats](https://github.com/HannahSchellekens/MCBorderlands/wiki/Weapon-base-stats)
 - Weapon generator
