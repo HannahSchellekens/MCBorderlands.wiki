@@ -93,18 +93,20 @@ TEDIORE | Perma-Sharp | Guaranteed | Hefty | Brisk | Quality | Refil
 
 ## Assault Rifles
 Manufacturer | Barrel |   |   |   |   |  
--- | -- | -- | -- | -- | -- | --
-  | BANDIT | DAHL | JAKOBS | TORGUE | VLADOF | VLADOF_MINIGUN
-BANDIT | Mashine Gun | Carbene | Ass Beeter! | Rokets! | Mashine Gun | Spinigun
-DAHL | Rifle | Carbine | Defender | Grenadier | Rifle | Minigun
-JAKOBS | Rifle | Scarab | Rifle | Cannon | Rifle | Gatling Gun
-TORGUE | Rifle | Root | Lance | Torpedo | Rifle | Spitter
-VLADOF | Rifle | Renegade | Guerilla | Rocketeer | Rifle | Spinigun
+-- | -- | -- | -- | -- | -- | -- | --
+  | ATLAS | BANDIT | DAHL | JAKOBS | TORGUE | VLADOF | VLADOF_MINIGUN
+ATLAS | V-System | B-System | V-System | Q-System | Q-System | N-System | B.R.R.-System
+BANDIT | Carbene | Mashine Gun | Carbene | Ass Beeter! | Rokets! | Mashine Gun | Spinigun
+DAHL | Carbine | Rifle | Carbine | Defender | Grenadier | Rifle | Minigun
+JAKOBS | Scarab | Rifle | Scarab | Rifle | Cannon | Rifle | Gatling Gun
+TORGUE | Root | Rifle | Root | Lance | Torpedo | Rifle | Spitter
+VLADOF | Renegade | Rifle | Renegade | Guerilla | Rocketeer | Rifle | Spinigun
 
 ### Prefix
 Manufacturer | Accessory |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --
   | BAYONET | SPEED | DAMAGE | FOREGRIP | MAGAZINE | ACCURACY | WILD
+ATLAS | Pentesting | Velocity | Force Pushed | Stable | Scalable | Peer Reviewed | XP
 BANDIT | Nifed | Fast Bulets | Nassty | Taktikal | Expandifide | Akurate | Wyld Asss
 DAHL | Breach | Deep | Attack | Patrol | Onslaught | Scout | Feral
 JAKOBS | Razor | Cowboy | Boss | Horse | Flush | Deadshot | Wild
