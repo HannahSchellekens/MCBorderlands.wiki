@@ -74,7 +74,7 @@ Vladof | Britva | Zammechat | Razrez | Dobby | Bolshy | Skorry | Gromky
 Manufacturer | Barrel | OTHER/INCENDIARY/SHOCK/CORROSIVE/SLAG/CRYO |  
 -- | -- | -- | --
   | BANDIT | MALIWAN | TEDIORE | DAHL | HYPERION
-BANDIT | Smig | Smig/Burny/Shoky/Barfy/Slagy/Freasy | Smig | Rokgun | Acurate smgg
+BANDIT | Smig | Smig/Burny/Shoky/Barfy/Slagy/Freazy | Smig | Rokgun | Acurate smgg
 DAHL | SMG | SMG/Beetle/Eel/Scorpion/Jackal/Polar Bear | SMG | Fox | Falcon
 HYPERION | Projectile Convergence | Projectile Convergence/Backburner/Storm/Weisenheimer/Wellness/AC | Projectile Convergence | Presence | Transmurdera
 MALIWAN | SubMalevolent Grace | SubMalevolent Grace/Provacateur/Vexation/Venom/Revenant/Subzero | SubMalevolent Grace | Trance | Gospel
