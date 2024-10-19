@@ -71,14 +71,14 @@ Maliwan | Sublime | Dandy | Gentleman's | Fashionable | Monstrous | Banbury | Ba
 Vladof | Britva | Zammechat | Razrez | Dobby | Bolshy | Skorry | Gromky
 
 ## SMGs
-Manufacturer | Barrel | OTHER/INCENDIARY/SHOCK/CORROSIVE/SLAG |  
+Manufacturer | Barrel | OTHER/INCENDIARY/SHOCK/CORROSIVE/SLAG/CRYO |  
 -- | -- | -- | --
   | BANDIT | MALIWAN | TEDIORE | DAHL | HYPERION
-BANDIT | Smig | Smig/Burny/Shoky/Barfy/Slagy | Smig | Rokgun | Acurate smgg
-DAHL | SMG | SMG/Beetle/Eel/Scorpion/Jackal | SMG | Fox | Falcon
-HYPERION | Projectile Convergence | Projectile Convergence/Backburner/Storm/Weisenheimer/Wellness | Projectile Convergence | Presence | Transmurdera
-MALIWAN | SubMalevolent Grace | SubMalevolent Grace/Provacateur/Vexation/Venom/Revenant | SubMalevolent Grace | Trance | Gospel
-TEDIORE | Subcompact MG | Subcompact MG/Kindle/Spark/Green/Chaff | Subcompact MG | Special | Ace
+BANDIT | Smig | Smig/Burny/Shoky/Barfy/Slagy/Freasy | Smig | Rokgun | Acurate smgg
+DAHL | SMG | SMG/Beetle/Eel/Scorpion/Jackal/Polar Bear | SMG | Fox | Falcon
+HYPERION | Projectile Convergence | Projectile Convergence/Backburner/Storm/Weisenheimer/Wellness/AC | Projectile Convergence | Presence | Transmurdera
+MALIWAN | SubMalevolent Grace | SubMalevolent Grace/Provacateur/Vexation/Venom/Revenant/Subzero | SubMalevolent Grace | Trance | Gospel
+TEDIORE | Subcompact MG | Subcompact MG/Kindle/Spark/Green/Chaff/Shiver | Subcompact MG | Special | Ace
 
 ### Prefix
 Manufacturer | Accessory |   |   |   |   |  
