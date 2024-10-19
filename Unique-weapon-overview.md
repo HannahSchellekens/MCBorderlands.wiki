@@ -1,4 +1,4 @@
-Browse the list of 98 implemented unique weapons:
+Browse the list of 102 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -42,6 +42,7 @@ Tediore | Legendary | Gun Gun | Gun Gunner gunned a gun of gunned guns. | Very f
 Torgue | Rare | Pocket Rocket | Did you ever have the feeling… | Deals 50% extra splash damage, higher damage. | +1 ammo consumption, +5 proj speed, +25% mag size, +30% dmg | world drop
 Torgue | Legendary | Unkempt Harold | Did I fire six, shots, or only five? Three? Seven. Whatever. | Shoots 3 pellets with the 2 side pellets spawning both another side   pellet after 0.25 sec. | +2 pellet, +2 ammo consumption, +1 mag, -25 proj speed | world drop
 Vladof | Legendary | Infinity | It's closer than you think! (no it isn't) | Shots do not consume ammo. Shoots in an infinity symbol pattern. | -10% fire rate, +10% dmg | world drop
+Vladof | Pearlescent | Stalker | You can run, but you can't hide. | Bulets ricochet 5 times. Increased damage, fire rate and magazine size. Reduced accuracy and bullet speed. | -67% proj speed, +5 bouces, -80% gravity, +20% dmg, -15% acc, +35% mag, +30% fire rate | world drop
 Vladof | Legendary | Stinger | It's like butter, baby. | Bullets bounce once, has a 20% chance of splitting into 2 bullets after   bouncing. | -20% fire rate, +1.5 acc | world drop
 
 ## Shotguns
@@ -69,6 +70,7 @@ Torgue | Legendary | Flakker | Flak the world. | Fires several invisible project
 Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
 -- | -- | -- | -- | -- | -- | --
 Bandit | Rare | CHOPPER | Get to it. | Massive magazine size. Continuously shoots with only one press of the   trigger. Extremely fast fire rate and low accuracy. | +790% mag, +3 pellets, +3 ammo consumption, +20% fire rate, 0.9995 recoil | world drop
+Bandit | Pearlescent | Sawbar | Surpresssing Fires!!! | After 150ms, shots fired spawn three other projectiles that travel out at an angle before exploding dealing 100% bonus splash damage. Always incendiary. | +10% dmg, +10% acc, +10% elt dmg, +10% elt chance, +10% elt duration, -20% proj speed | world drop
 Dahl | Rare | Scorpio | Say not in grief: "He is no more." but live in thankfulness   that he was. | Increased magazine size. Has a 15% chance of firing an extra shot. | +2% dmg, +1 burst, +0.002 recoil, +25% mag | world drop
 Dahl | Legendary | Veruc | I want that rifle, Daddy! | Fires 3 projectiles at the cost of 2 bullets in a horizontally linear   spread. Fires a five-round horizontal burst, but each group gets   progressively tighter towards the center bullet. | +25% dmg, +2.4 acc, +35% mag | world drop
 Jakobs | Rare | Damned Cowboy | Speak Softly. Carry This. | High damage and crit, lower fire rate. | +65% dmg, +55% crit, -50% fire rate, +2.5 acc | world drop
@@ -92,6 +94,7 @@ Hyperion | Legendary | Patience | Most people overestimate what they can do in o
 Jakobs | Legendary | Amigo Sincero | A true friend can penetrate any barrier. | Extremely high damage. Damage ignores armour. Low fire rate. | -50% fire rate, +150% dmg | world drop
 Jakobs | Rare | Buffalo | Bison Bison had had had had had. Bison Bison Bison shi shi shi. | Increased damage, decreased fire rate. | -0.7 acc, +50% dmg, -50% fire rate | world drop
 Jakobs | Rare | Cobra | Found out about this, I was like, "DAAAMN, I'm bringing that gun   BACK!" | Does 80% bonus explosive splash damage. Increased damage. | -60% fire rate, +26.5% dmg | world drop
+Jakobs | Pearlescent | Godfinger | Such a Cod Finger. | Spawns a new bullet every 0.2 sec up to 9 times with the last one spawning 4. Decreased projectile speed. | +10% dmg, -20% proj speed, +0.6 acc | world drop
 Jakobs | Rare | Plunkett | Make sure they know the first one wasn't an accident. | Critical hits remove bullets directly from your backpack instead of the weapon's magazine. Effect is provided by the grip. | | world drop
 Jakobs | Legendary | Skullmasher | Makes your brain hurt. | Shoots 5 pellets with lower accuracy. | -65% dmg, +4 pellets, -8% accuracy | world drop
 Maliwan | Rare | Chère-Amie | Je suis enchante, Ou est le bibliotheque? | Heals for 15% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. | +0.15 transfusion, +20% crit | world drop
@@ -132,6 +135,7 @@ Maliwan | Legendary | Pyrophobia | It's actually a fairly rational fear in this 
 Torgue | Rare | ANGRY BIRD | You can put wings on a pig, but you don't make it an eagle. | Shoots two explosive chicken. Increased splash radius. | -40% dmg, +1 pellet, +10% splash radius | world drop
 Torgue | Rare | Creamer | non-dairy | Heals for 2% of damage dealt. Increased damage. Rockets explode and split   into two after a certain distance. | +20% dmg, -10 proj speed, +0.02 transfusion | world drop
 Torgue | Legendary | Nukem | Name Dropper. | Massive splash radius. Increased damage. Rockets arc more than usual. | +40% dmg, -30% fire rate, +1 ammo consumption, -20% mag, +300% gravity,   -10 proj speed, +150% splash radius | world drop
+Torgue | Pearlescent | Tunguska | It will split the sky in two. | Increased blast radius. Impact rocket deals 25% damage and launches a secondary projectile upward with 100% damage with 3x splash radius. | +0.036 acc, +1 mag | world drop
 Torgue | Rare | Twelve Pounder | Nec Pluribus Impar, Bitches. | Shoots cannonballs that bounce once. Increased damage, reload speed and   accuracy. Lower magazine, fire rate. | +35% dmg, -50% mag, -50% reload speed, -10% fire rate, +100% gravity,   +1.5 acc | world drop
 Vladof | Legendary | Barrage | Justice rains from above | Shoots tracker rockets. When hitting a target, shoots 20 homing missiles to the target entity for 10% damage each. | -38% mag, +10% reload speed, +1 ammo consumption, 100% acc, 0.5 fire rate | world drop
 Vladof | Legendary | Mongol | The Horde will always return! | Fires a single large rocket that sporadically releases multiple smaller   rockets at random angles along its flight path. Consumes 2 ammo per shot. | +6% dmg, -50% fire rate, -1 mag, -15 proj speed, +1 ammo consumption | world drop
