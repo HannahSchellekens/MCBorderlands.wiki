@@ -1,4 +1,4 @@
-Browse the list of 102 implemented unique weapons:
+Browse the list of 103 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
