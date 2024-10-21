@@ -29,13 +29,41 @@ The buff is significantly higher on Atlas weapons.
 
 
 ## Bandit
+**Weapon types**: Pistols, Shotguns, SMGs, Assault Rifles, Rocket Launchers
 
+Bandit guns allow you to embrace your inner psycho and shoot all day long with their massive magazines at the cost of accuracy and damage. The stats are slightly buffed in this plugin.
+
+### Weapon parts
+Bandit parts generally increase magazine size and damage, but reduce accuracy.
+
+![image](https://github.com/user-attachments/assets/60dbde8b-4a54-4fa2-a956-c9cfe65baa89)
 
 
 ## Dahl
+**Weapon types**: Pistols, Assault Rifles, SMGs, Snipers
+
+Dahl weapons are renowned for their stability and reliability in combat.
+All weapons feature burst fire.
+Their general stats are slightly underwhelming.
+
+### Weapon parts
+Dahl parts generally increase accuracy and reduce recoil at the cost of a slight damage penalty.
+
+![image](https://github.com/user-attachments/assets/867b2135-1021-4747-bab6-c5b1b3b45cf5)
 
 
 ## Hyperion
+**Weapon types**: Pistols, Shotguns, SMGs, Snipers
+
+Hyperion guns are highly accurate with increased critical hit damage.
+All weapons feature reversed recoil, meaning that the weapons get increasingly more accurate when holding the trigger for longer.
+
+### Weapon parts
+Hyperion parts improve accuracy and recoil at the cost of damage and magazine size.
+Pistol and SMG barrels will add a slight critical hit bonus to the weapon.
+
+![image](https://github.com/user-attachments/assets/a72a6f3e-2acc-401a-872e-dee106277381)
+
 
 
 ## Jakobs
