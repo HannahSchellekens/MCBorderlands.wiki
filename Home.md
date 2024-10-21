@@ -19,7 +19,7 @@ Here you will find loads of information regarding this plugin.
 - Adding a new unique weapon
 - Code architecture
 - [Gun effect behaviour list](https://github.com/HannahSchellekens/MCBorderlands/wiki/Gun-effect-behaviours-list)
-- Package overview
+- [Package overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Package-overview)
 
 ## Showcase
 - Highlight reel of gun effects
