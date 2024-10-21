@@ -13,7 +13,7 @@ Manufacturers:
 * [Jakobs](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#jakobs)
 * [Maliwan](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#maliwan)
 * [Tediore](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#tediore)
-* [Torgue](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#torgue)
+* [TORGUE](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#torgue)
 * [Vladof](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#vladof)
 
 ## Atlas
@@ -108,7 +108,7 @@ They slightly reduce bulllet speed and reload speed.
 ![image](https://github.com/user-attachments/assets/60d4f5da-a2e2-4ff4-90ed-63625d31a01d)
 
 
-## Torgue
+## TORGUE
 **WEAPON TYPES**: PISTOLS, ASSAULT RIFLES, SHOTGUNS, ROCKET LAUNCHERS
 
 TORGUE WEAPONS ARE ALWAYS EXPLOSIVE.
