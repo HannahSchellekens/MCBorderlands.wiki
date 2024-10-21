@@ -1,6 +1,9 @@
 Each weapon is made by a certain manufacturer.
 The manufacturer determines the [base stats](https://github.com/HannahSchellekens/MCBorderlands/wiki/Weapon-base-stats) of the weapon as well as its manufacturer gimmick. Each weapon is also made up of different parts of different manufacturers.
 Each part adds their own (smaller) modifiers and gimmicks to the base stats of the weapon.
+The overview below shows an overview of the stat modifiers.
+These could be slightly inaccurate if they are changed in code.
+An up to date overview can be found in the [weapon parts package](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/parts) in the source code.
 
 Manufacturers:
 * [Atlas](https://github.com/HannahSchellekens/MCBorderlands/wiki/Manufacturers/#atlas)
