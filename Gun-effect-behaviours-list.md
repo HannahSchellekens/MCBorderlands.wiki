@@ -1,5 +1,8 @@
-Custom gun effects are implemented using [GunBehaviour](https://github.com/HannahSchellekens/MCBorderlands/blob/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/GunBehaviour.kt)s.
+Custom gun effects are implemented using [GunBehaviour](https://github.com/HannahSchellekens/MCBorderlands/blob/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/GunBehaviour.kt)-hooks.
 These are interfaces that are checked for in the gun engine and allow you to add custom behaviour at certain execution points. All available behaviours can be found in the [source code](https://github.com/HannahSchellekens/MCBorderlands/blob/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/GunBehaviour.kt) or in the list below.
+
+All implemented gun behaviours can be found in the [`mcbl.maliwan.weapons.gun.behaviour`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour) package.
+See these implementations for example gun effects.
 
 Behaviour | Description
 -- | --
