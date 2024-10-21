@@ -18,7 +18,7 @@ Here you will find loads of information regarding this plugin.
 - Adding a new named enemy
 - Adding a new unique weapon
 - Code architecture
-- Gun effect behaviour list
+- [Gun effect behaviour list](https://github.com/HannahSchellekens/MCBorderlands/wiki/Gun-effect-behaviours-list)
 - Package overview
 
 ## Showcase
