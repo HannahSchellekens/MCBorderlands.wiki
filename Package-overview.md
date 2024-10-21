@@ -26,20 +26,20 @@ Package | Description
 [`maliwan.mcbl.weapons.gun.behaviour.launcher`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/launcher) | Custom Rocket Launcher behaviour and unique gun definitions
 [`maliwan.mcbl.weapons.gun.behaviour.pistol`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/pistol) | Custom Pistol behaviour and unique gun definitions
 [`maliwan.mcbl.weapons.gun.behaviour.rifle`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/rifle) | Custom Assault Rifle behaviour and unique gun definitions
-[`maliwan.mcbl.weapons.gun.behaviour.shotgun`]() | Custom Shotgun behaviour and unique gun definitions
-[`maliwan.mcbl.weapons.gun.behaviour.smg`]() | Custom SMG behaviour and unique gun definitions
-[`maliwan.mcbl.weapons.gun.behaviour.sniper`]() | Custom Sniper behaviour and unique gun definitions
-[`maliwan.mcbl.weapons.gun.names`]() | Reads and provides weapon names
-[`maliwan.mcbl.weapons.gun.parts`]() | Weapon part and unique weapon part definitions
-[`maliwan.mcbl.weapons.gun.pattern`]() | Bullet pattern data structures
-[`maliwan.mcbl.weapons.gun.stats`]() | Reads and provides weapon base stats.
+[`maliwan.mcbl.weapons.gun.behaviour.shotgun`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/shotgun) | Custom Shotgun behaviour and unique gun definitions
+[`maliwan.mcbl.weapons.gun.behaviour.smg`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/smg) | Custom SMG behaviour and unique gun definitions
+[`maliwan.mcbl.weapons.gun.behaviour.sniper`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour/sniper) | Custom Sniper behaviour and unique gun definitions
+[`maliwan.mcbl.weapons.gun.names`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/names) | Reads and provides weapon names
+[`maliwan.mcbl.weapons.gun.parts`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/parts) | Weapon part and unique weapon part definitions
+[`maliwan.mcbl.weapons.gun.pattern`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/pattern) | Bullet pattern data structures
+[`maliwan.mcbl.weapons.gun.stats`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/stats) | Reads and provides weapon base stats.
 
 ## Resources
 Folder `src/main/resources`.
 
 Package | Description
 -- | --
-`/` | Spigot-plugin information
-`gun` | Gun information
-`gun.base` | Base stats for guns
-`gun.names` | Default gun names
+[`/`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/resources) | Spigot-plugin information
+[`gun`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/resources/gun) | Gun information
+[`gun.base`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/resources/gun/base) | Base stats for guns
+[`gun.names`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/resources/gun/names) | Default gun names
