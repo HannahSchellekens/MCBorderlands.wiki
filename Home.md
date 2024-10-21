@@ -18,7 +18,7 @@ Here you will find loads of information regarding this plugin.
 - Adding a new named enemy
 - Adding a new unique weapon
 - Code architecture
-- Gun behaviours
+- Gun behaviour overview
 - Package overview
 
 ## Showcase
