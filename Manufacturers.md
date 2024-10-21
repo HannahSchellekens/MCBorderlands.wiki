@@ -67,19 +67,64 @@ Pistol and SMG barrels will add a slight critical hit bonus to the weapon.
 
 
 ## Jakobs
+**Weapon types**: Pistols, Assault Rifles, Shotguns, Snipers
 
+Jakobs weapons deal lots of damage with lots of critical damage. 
+They have relatively low magazines and high recoil and are never elemental and rarely explosive.
+
+### Weapon parts
+Jakobs parts greatly increase base damage at the cost of recoil, accuracy and fire rate.
+
+![image](https://github.com/user-attachments/assets/c57c5c11-327b-46ec-a524-b5df23e99aa9)
 
 
 ## Maliwan
+**Weapon types**: Pistols, Snipers, SMGs, Rocket Launchers
 
+Maliwan wants you to kill your enemies with flair.
+Maliwan weapons specialize in elemental damage making their guns deal more elemental damage and have a higher chance to inflict elemental status effects.
+Their guns are also slightly more accurate.
+
+### Weapon parts
+Maliwan parts increse elemental prowess, accuracy and recoil.
+
+![image](https://github.com/user-attachments/assets/c9307247-9f5e-4a71-9ddb-9676e38097f9)
 
 
 ## Tediore
+**Weapon types**: Pistols, Shotguns, SMGs, Rocket Launchers
 
+Tediore weapons will explode when reloaded.
+The more bullets are left in the clip, the more damage the grenade guns will inflict.
+Tediore weapons are made for the common people with cheap guns, low stats and great reload speeds.
+
+### Weapon parts
+Tediore parts do relatively little.
+They slightly reduce bulllet speed and reload speed.
+
+![image](https://github.com/user-attachments/assets/60d4f5da-a2e2-4ff4-90ed-63625d31a01d)
 
 
 ## Torgue
+**WEAPON TYPES**: PISTOLS, ASSAULT RIFLES, SHOTGUNS, ROCKET LAUNCHERS
 
+TORGUE WEAPONS ARE ALWAYS EXPLOSIVE.
+BECAUSE EXPLOSIONS ARE BADASS!
+THEY ARE NOT ACCURATE, BUT YOU DO NOT NEED THAT TO DEAL MASSIVE AMOUNTS OF EXPLOSIVE DAMAGE WEEEEEHHOOOOOOOOOOOOO!
+
+### WEAPON PARTS
+TORGUE PARTS INCREASE DAMAGE BUT DECREASE ACCURACY BECAUSE ITS OVERRRAAATETEEDD. OUR BARRELS ON ASSAULT RIFLES WILL ALSO PROVIDE UNIQUE EFFECTS TO DIFFERENT MANUFACTURERS.
+
+![image](https://github.com/user-attachments/assets/b5ba66a2-2e2e-4a3f-bec4-1052f1bc56b1)
 
 
 ## Vladof
+**Weapon types**: Pistols, Snipers, Assault Rifles, Rocket Launchers
+
+You don't need to be a better shot, you just need to shoot more bullets.
+High fire rates, lower accuracy.
+
+### Weapon parts
+Vladof parts increase firerate and magazine size at the cost of accuracy. The Assault Rifle Spinigun barrel will greatly increase fire rate but features a windup time before reaching maximum fire rate.
+
+![image](https://github.com/user-attachments/assets/241cf9f0-3afb-4bca-bd80-044d087da614)
