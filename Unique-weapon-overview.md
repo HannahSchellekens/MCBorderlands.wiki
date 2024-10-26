@@ -82,7 +82,7 @@ Torgue | Rare | Boom Puppy | Boom! Boom! Boom! BOOM! BOOOM!!!! GOOD DOGGY!!! | S
 Vladof | Rare | Hail | What play thing can you offer me today? | Projectiles ascend before falling in an arc. After a certain distance,   bullets will split in two. Heals for 3% of damage dealt. High crit damage.   80% elemental splash damage. | +30% dmg, +0.03 transfusion, +150% crit, +20% mag, +4 acc, -50% proj   speed, +300% gravity | world drop
 Vladof | Rare | Ice Scream | Winter is numbing. | Spinigun with higher freeze chance and slightly increased magazine size. Always cryo. Plays a song while firing. | +20% elt chance, +3 mag | world drop
 Vladof | Legendary | Shredifier | Speed Kills. | High fire rate and magazine size. Fire rate ramps up after firing for a   while. | +3% dmg, +5 acc, +20% fire rate, +45% mag | world drop
-Vladof | Pearlescent | The Monarch | The deadly sting of the monarch!. | Vastly increased damage. Fires 3-10 bullets in a crown pattern. Doubles the pellet count and ammo consumption when crouching, slowing the wielder down. | world drop
+Vladof | Pearlescent | The Monarch | The deadly sting of the monarch!. | Vastly increased damage. Fires 3-10 bullets in a crown pattern. Doubles the pellet count and ammo consumption when crouching, slowing the wielder down. | +30% dmg (divided by 4 on the weapon card), +0.004 recoil | world drop
 Vladof | Legendary | Vampire | Blood is fuel. | Killing an enemy doubles pellet count for 4 seconds. Increased accuracy, recoil, damage, magazine size. Decreased fire rate. Heals for 1% of damage dealt. Cannot spawn with spinigun barrel. | +0.01 transfusion, +1.5 acc, +0.0015 recoil, +10% dmg, -20% fire rate, +20% mag | world drop
 
 ## Snipers
