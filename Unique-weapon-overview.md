@@ -68,22 +68,22 @@ Torgue | Legendary | Flakker | Flak the world. | Fires several invisible project
 
 ## Assault Rifles
 
-Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
--- | -- | -- | -- | -- | -- | --
-Bandit | Rare | CHOPPER | Get to it. | Massive magazine size. Continuously shoots with only one press of the   trigger. Extremely fast fire rate and low accuracy. | +790% mag, +3 pellets, +3 ammo consumption, +20% fire rate, 0.9995 recoil | world drop
-Bandit | Pearlescent | Sawbar | Surpresssing Fires!!! | After 150ms, shots fired spawn three other projectiles that travel out at an angle before exploding dealing 100% bonus splash damage. Always incendiary. | +10% dmg, +10% acc, +10% elt dmg, +10% elt chance, +10% elt duration, -20% proj speed | world drop
-Dahl | Rare | Scorpio | Say not in grief: "He is no more." but live in thankfulness   that he was. | Increased magazine size. Has a 15% chance of firing an extra shot. | +2% dmg, +1 burst, +0.002 recoil, +25% mag | world drop
-Dahl | Legendary | Veruc | I want that rifle, Daddy! | Fires 3 projectiles at the cost of 2 bullets in a horizontally linear   spread. Fires a five-round horizontal burst, but each group gets   progressively tighter towards the center bullet. | +25% dmg, +2.4 acc, +35% mag | world drop
-Jakobs | Rare | Damned Cowboy | Speak Softly. Carry This. | High damage and crit, lower fire rate. | +65% dmg, +55% crit, -50% fire rate, +2.5 acc | world drop
-Jakobs | Legendary | Hammer Buster | Gar! Gorarr! My dad's a scientist! GWARRRR!!!! | High crit and damage. | +65% crit, +60% dmg | world drop
-Jakobs | Rare | Stinkpot | We're pirates. We don't follow the rules | Does only splash damage. Projectiles bounce and look like llama spit.   Always corrosive. | +1 bounce, +12% dmg | world drop
-Jakobs | Rare | Stomper | Oh, sorry, was that your head? | Lower damage, higher crit. | -10% dmg, +50% crit | world drop
-Torgue | Rare | Boom Puppy | Boom! Boom! Boom! BOOM! BOOOM!!!! GOOD DOGGY!!! | Shoots piercing grenades that bounce 6 times and deal splash damage every   bounce. Fixed "Tiny Tina's" prefix. | -17% fire rate, -2 ammo consumption, +125% splash radius, -65% proj   speed, +250% gravity | world drop
-Vladof | Rare | Hail | What play thing can you offer me today? | Projectiles ascend before falling in an arc. After a certain distance,   bullets will split in two. Heals for 3% of damage dealt. High crit damage.   80% elemental splash damage. | +30% dmg, +0.03 transfusion, +150% crit, +20% mag, +4 acc, -50% proj   speed, +300% gravity | world drop
-Vladof | Rare | Ice Scream | Winter is numbing. | Spinigun with higher freeze chance and slightly increased magazine size. Always cryo. Plays a song while firing. | +20% elt chance, +3 mag | world drop
-Vladof | Legendary | Shredifier | Speed Kills. | High fire rate and magazine size. Fire rate ramps up after firing for a   while. | +3% dmg, +5 acc, +20% fire rate, +45% mag | world drop
-Vladof | Pearlescent | The Monarch | The deadly sting of the monarch!. | Vastly increased damage. Fires 3-10 bullets in a crown pattern. Doubles the pellet count and ammo consumption when crouching, slowing the wielder down. | +30% dmg (divided by 4 on the weapon card), +0.004 recoil | world drop
-Vladof | Legendary | Vampire | Blood is fuel. | Killing an enemy doubles pellet count for 4 seconds. Increased accuracy, recoil, damage, magazine size. Decreased fire rate. Heals for 1% of damage dealt. Cannot spawn with spinigun barrel. | +0.01 transfusion, +1.5 acc, +0.0015 recoil, +10% dmg, -20% fire rate, +20% mag | world drop
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot | Part
+-- | -- | -- | -- | -- | -- | -- | --
+Bandit | Rare | CHOPPER | Get to it. | Massive magazine size. Continuously shoots with only one press of the   trigger. Extremely fast fire rate and low accuracy. | +790% mag, +3 pellets, +3 ammo consumption, +20% fire rate, 0.9995 recoil | world drop | grip
+Bandit | Pearlescent | Sawbar | Surpresssing Fires!!! | After 150ms, shots fired spawn three other projectiles that travel out at an angle before exploding dealing 100% bonus splash damage. Always incendiary. | +10% dmg, +10% acc, +10% elt dmg, +10% elt chance, +10% elt duration, -20% proj speed | world drop | barrel
+Dahl | Rare | Scorpio | Say not in grief: "He is no more." but live in thankfulness that he was. | Increased magazine size. Has a 15% chance of firing an extra shot. | +2% dmg, +1 burst, +0.002 recoil, +25% mag | world drop | barrel
+Dahl | Legendary | Veruc | I want that rifle, Daddy! | Fires 3 projectiles at the cost of 2 bullets in a horizontally linear   spread. Fires a five-round horizontal burst, but each group gets   progressively tighter towards the center bullet. | +25% dmg, +2.4 acc, +35% mag | world drop | barrel
+Jakobs | Rare | Damned Cowboy | Speak Softly. Carry This. | High damage and crit, lower fire rate. | +65% dmg, +55% crit, -50% fire rate, +2.5 acc | world drop | barrel
+Jakobs | Legendary | Hammer Buster | Gar! Gorarr! My dad's a scientist! GWARRRR!!!! | High crit and damage. | +65% crit, +60% dmg | world drop | barrel
+Jakobs | Rare | Stinkpot | We're pirates. We don't follow the rules | Does only splash damage. Projectiles bounce and look like llama spit.   Always corrosive. | +1 bounce, +12% dmg | world drop | barrel
+Jakobs | Rare | Stomper | Oh, sorry, was that your head? | Lower damage, higher crit. | -10% dmg, +50% crit | world drop | barrel
+Torgue | Rare | Boom Puppy | Boom! Boom! Boom! BOOM! BOOOM!!!! GOOD DOGGY!!! | Shoots piercing grenades that bounce 6 times and deal splash damage every   bounce. Fixed "Tiny Tina's" prefix. | -17% fire rate, -2 ammo consumption, +125% splash radius, -65% proj   speed, +250% gravity | world drop | barrel
+Vladof | Rare | Hail | What play thing can you offer me today? | Projectiles ascend before falling in an arc. After a certain distance,   bullets will split in two. Heals for 3% of damage dealt. High crit damage.   80% elemental splash damage. | +30% dmg, +0.03 transfusion, +150% crit, +20% mag, +4 acc, -50% proj   speed, +300% gravity | world drop | barrel
+Vladof | Rare | Ice Scream | Winter is numbing. | Spinigun with higher freeze chance and slightly increased magazine size. Always cryo. Plays a song while firing. | +20% elt chance, +3 mag | world drop | barrel
+Vladof | Legendary | Shredifier | Speed Kills. | High fire rate and magazine size. Fire rate ramps up after firing for a   while. | +3% dmg, +5 acc, +20% fire rate, +45% mag | world drop | barrel
+Vladof | Pearlescent | The Monarch | The deadly sting of the monarch!. | Vastly increased damage. Fires 3-10 bullets in a crown pattern. Doubles the pellet count and ammo consumption when crouching, slowing the wielder down. | +30% dmg (divided by 4 on the weapon card), +0.004 recoil | world drop | barrel
+Vladof | Legendary | Vampire | Blood is fuel. | Killing an enemy doubles pellet count for 4 seconds. Increased accuracy, recoil, damage, magazine size. Decreased fire rate. Heals for 1% of damage dealt. Cannot spawn with spinigun barrel. | +0.01 transfusion, +1.5 acc, +0.0015 recoil, +10% dmg, -20% fire rate, +20% mag | world drop | grip
 
 ## Snipers
 
