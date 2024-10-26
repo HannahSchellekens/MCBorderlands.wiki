@@ -1,4 +1,4 @@
-Browse the list of 104 implemented unique weapons:
+Browse the list of 105 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -131,6 +131,7 @@ Bandit | Legendary | Badaboom | Multi-kill. | Double pellet count. | +100% pelle
 Bandit | Rare | Roaster (incendiary) | Gonna cook someone today | High elemental chance and damage. Fixed "Toasty" prefix. Always   incendiary. | +50% elt chance, +50% elt dmg | world drop
 Bandit | Rare | Roaster (shock) | Toasty! | High elemental chance and damage. Fixed "Zappy" prefix. Always   shock. | +50% elt chance, +50% elt dmg | world drop
 Maliwan | Pearlescent | Avatar State | Everything changed when the Vault Hunters attacked. | Deals shock, corrosive, incendiary and explosive damage. DoTs stack. High   elemental duration and splash radius. | +1 mag, +1 ammo consumption, -15% dmg, +50% elt duration, +20% splash   radius | world drop
+Maliwan | Legendary | Blizzard | You have to let it go | Extremely low damage. Extreme cryo efficacy. Spawns 9-19 child explosions in a large area. | -99% dmg, +30% splash radius, +30% elt chance | world drop
 Maliwan | Legendary | Cryophobia | No argument here. | Projectiles explode multiple times mid-flight at set time intervals before impact. DoTs stack. Always cryo. | +6% dmg, -10% reload speed, -10 proj speed | world drop
 Maliwan | Rare | Hive | Full of bees. | Fires a hive rocket that creates a hive at the first object it hits, or after 0.5sec. The hive will spawn 18 child rockets for 10% damage every 8 game ticks. After this the hive will explode. Consumes 3 ammo per shot. Always corrosive. | -40% fire rate, +20% reload speed, +2 mag, +2 ammo consumption, -50% proj speed | world drop
 Maliwan | Legendary | Pyrophobia | It's actually a fairly rational fear in this case. | Projectiles explode multiple times mid-flight at set time intervals   before impact. DoTs stack. Always incendiary. | +6% dmg, -10% reload speed, -10 proj speed | world drop
