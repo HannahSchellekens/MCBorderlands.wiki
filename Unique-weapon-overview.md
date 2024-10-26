@@ -1,4 +1,4 @@
-Browse the list of 106 implemented unique weapons:
+Browse the list of 107 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -101,6 +101,7 @@ Jakobs | Pearlescent | Godfinger | Such a Cod Finger. | Spawns a new bullet ever
 Jakobs | Rare | Plunkett | Make sure they know the first one wasn't an accident. | Critical hits remove bullets directly from your backpack instead of the weapon's magazine. Effect is provided by the grip. | | world drop
 Jakobs | Legendary | Skullmasher | Makes your brain hurt. | Shoots 5 pellets with lower accuracy. | -65% dmg, +4 pellets, -8% accuracy | world drop
 Maliwan | Rare | Chère-Amie | Je suis enchante, Ou est le bibliotheque? | Heals for 15% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. | +0.15 transfusion, +20% crit | world drop
+Maliwan | Pearlescent | Storm | Tut, Tut, it looks like rain. | Spawns 4 shock orbs around the impact point that deal 4x25% shock damage in a radius around it. Increased damage, elemental damage and splash radius. DoTs stack. Always shock. | +6% dmg, +250% splash radius, +30% elt dmg | world drop
 Maliwan | Legendary | Volcano | Pele humbly requests a sarifice, if it's not too much trouble. | Deals 100% bonus splash damage instead of 50%. Large splash radius.   Longer elemental duration. DoTs stack. Always incendiary. | +3% dmg, +250% splash radius, +30% elt dmg, +50% elt duration. | world drop
 Vladof | Legendary | Lyudmila | Man killer. | Bullets spawn 2 side pellets 120ms after having been fired. Side pellets deal 75% damage. | +8% dmg, +15 acc, +25% crit, +0.001 recoil | world drop
 
