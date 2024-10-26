@@ -16,7 +16,7 @@ Here you will find loads of information regarding this plugin.
 ## Contributing
 - [Adding new content](https://github.com/HannahSchellekens/MCBorderlands/wiki/Adding-new-content)
 - Code architecture
-- Contribution guidelines
+- [Contribution guidelines](https://github.com/HannahSchellekens/MCBorderlands/blob/master/CONTRIBUTING.md)
 - [Gun effect behaviour list](https://github.com/HannahSchellekens/MCBorderlands/wiki/Gun-effect-behaviours-list)
 - [Package overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Package-overview)
 
