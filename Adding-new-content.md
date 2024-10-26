@@ -55,7 +55,7 @@ open class NewUniqueWeapon : UniqueGun, PostGenerationBehaviour {
 
 ### 2. Pick weapon part
 Determine for yourself which weapon part in the final gun assembly provides the unique gun effect.
-The gun engine (after following the later steps) will replace one of the guns parts by this unique weapon part.
+The gun engine (after following the later steps) will replace one of the gun's parts by this unique weapon part.
 This also means that the default manufacturer effects will not be applied.
 Use the first line in `onFinishGeneration(GunProperties, WeaponAssembly)` to apply the manufacturer weapon part bonuses (see skeleton code in step 1).
 
