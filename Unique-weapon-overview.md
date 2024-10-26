@@ -11,7 +11,7 @@ Browse the list of 107 implemented unique weapons:
 
 Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot | Part
 -- | -- | -- | -- | -- | -- | -- | --
-Bandit | Rare | Dumpster | I Love Trash | Empties the whole magazine at once. Has a massive reload time. | | grip | world drop
+Bandit | Rare | Dumpster | I Love Trash | Empties the whole magazine at once. Has a massive reload time. | | world drop | grip
 Bandit | Legendary | Gub | Abt Natural | Increased damage, magazine and accuracy. Always Corrosive. | +50% dmg, -10 proj speed, +0.8 acc, +50% mag | world drop
 Bandit | Legendary | Zim | Would you like to know more? | Increased damage, magazine and accuracy. Always Cryo. | +50% dmg, -10 proj speed, +0.8 acc, +50% mag | world drop
 Bandit | Rare | Tinderbox | Good for starting fires. | High elemental chance. Fixed "Flynt's" prefix. | +50% gravity, +1 ammo consumption, -15% dmg, +100% elt chance, -22% fire   rate | world drop
