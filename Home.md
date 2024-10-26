@@ -14,10 +14,9 @@ Here you will find loads of information regarding this plugin.
 - Weapon properties
 
 ## Contributing
-- Adding a new gun engine property
-- Adding a new named enemy
-- Adding a new unique weapon
+- [Adding new content](https://github.com/HannahSchellekens/MCBorderlands/wiki/Adding-new-content)
 - Code architecture
+- Contribution guidelines
 - [Gun effect behaviour list](https://github.com/HannahSchellekens/MCBorderlands/wiki/Gun-effect-behaviours-list)
 - [Package overview](https://github.com/HannahSchellekens/MCBorderlands/wiki/Package-overview)
 
