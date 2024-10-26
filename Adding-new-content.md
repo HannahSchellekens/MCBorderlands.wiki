@@ -32,7 +32,7 @@ import maliwan.mcbl.weapons.gun.behaviour.UniqueGun
 import maliwan.mcbl.weapons.gun.parts.PistolParts
 
 /**
- * @author Hannah Schellekens
+ * @author <author name>
  */
 open class NewUniqueWeapon : UniqueGun, PostGenerationBehaviour {
 
