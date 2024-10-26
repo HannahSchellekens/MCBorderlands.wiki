@@ -95,6 +95,8 @@ UniqueGunPart.UniqueWeaponPart(Manufacturer.MALIWAN, WeaponClass.PISTOL, PistolP
 ```
 Make sure to match the manufacturer with step 1, and to match the weapon class and part with step 2 and 3.
 
+If the effects are applied by the capacitor, use `UniqueGunPart.UniqueCapacitor` instead of `UniqueGunPart.UniqueWeaponPart`.
+
 ### 5. Implement your effect
 Below are some pointers for implementing your gun effect.
 Look around in the [`maliwan.mcbl.weapons.gun.behaviour`](https://github.com/HannahSchellekens/MCBorderlands/tree/master/src/main/kotlin/maliwan/mcbl/weapons/gun/behaviour) package to see how other effects are implemented.
