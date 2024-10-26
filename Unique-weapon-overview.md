@@ -9,7 +9,7 @@ Browse the list of 107 implemented unique weapons:
 
 ## Pistols
 
-Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Part | Loot
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot | Part
 -- | -- | -- | -- | -- | -- | -- | --
 Bandit | Rare | Dumpster | I Love Trash | Empties the whole magazine at once. Has a massive reload time. | | grip | world drop
 Bandit | Legendary | Gub | Abt Natural | Increased damage, magazine and accuracy. Always Corrosive. | +50% dmg, -10 proj speed, +0.8 acc, +50% mag | world drop
