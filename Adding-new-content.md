@@ -60,10 +60,10 @@ This also means that the default manufacturer effects will not be applied.
 Use the first line in `onFinishGeneration(GunProperties, WeaponAssembly)` to apply the manufacturer weapon part bonuses (see skeleton code in step 1).
 
 General guidelines for picking the weapon part:
+- **barrel**: for almost all major effects, bullet patterns and gimmicks, when in doubt: pick the barrel
 - **grip**: for effects related to reloading, trigger effects and magazine manipulation
 - **capacitor**: for elemental effects
 - **accessory**: in very niche cases when meant to add functionality instead of changing existing functionality, rarely used
-- **barrel**: for almost all major effects, bullet patterns and gimmicks, when in doubt pick the barrel
 - **stock**: recoil and accuracy effects, generally not used
 - **exhaust**: fly patterns, only rocket launchers
 
