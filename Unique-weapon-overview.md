@@ -107,8 +107,8 @@ Vladof | Legendary | Lyudmila | Man killer. | Bullets spawn 2 side pellets 120ms
 
 
 ## SMGs
-Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
--- | -- | -- | -- | -- | -- | --
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot | Part
+-- | -- | -- | -- | -- | -- | -- | --
 Bandit | Epic | Bone Shredder | The Lead Wind Blows! | Fires 2 extra bullets at the cost of 2 ammo per shot. Reduced damage and   accuracy. | +2 pellets, +1 ammo consumption, -20% dmg, -15 acc | world drop | barrel
 Bandit | Legendary | Slagga | blagaga | High slag chance. Increased pellet count, fire rate, magazine and   elemental chance. Decreased damage and accuracy. Always slag. | +2 pellets, -40% dmg, -15 acc, +14% fire rate, +30% mag, +60% elt chance | world drop | barrel
 Dahl | Legendary | Emperor | You know… for him. | Bullets pierce targets. Increased damage and magazine size. Decreased   accuracy and fire rate. | +1 burst, +50% dmg, -2 acc, -20% fire rate, +40% mag | world drop | barrel
