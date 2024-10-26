@@ -49,7 +49,7 @@ Vladof | Legendary | Stinger | It's like butter, baby. | Bullets bounce once, ha
 ## Shotguns
 
 Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot | Part
--- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- | --
 Bandit | Rare | Boganella | Rack off ya dag! | Increased stats. Unique voice module. | +10% dmg, +2 mag, +10% fire rate, +10% acc, +2 pellets | world drop | barrel
 Bandit | Rare | Dog | Because one barrel ain't enough, and two is too few. | Increased stats. Barks when shooting. Fixed "Thre" prefix. | +3.5% dmg, +40% fire rate, +25% mag | world drop | barrel
 Bandit | Rare | RokSalt | Don't retreat. Instead, reload! | Increased stats. Fast reload speed. | +6% dmg, +1 pellet, +30% acc, +20% fire rate, -40% reload time. | world drop | grip
