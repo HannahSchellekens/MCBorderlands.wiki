@@ -87,43 +87,43 @@ Vladof | Legendary | Vampire | Blood is fuel. | Killing an enemy doubles pellet 
 
 ## Snipers
 
-Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
--- | -- | -- | -- | -- | -- | --
-Dahl | Legendary | Pitchfork | Mainstream'd! | Fires 5 shots in a horizontal line. Increased accuracy and magazine size. | +1 ammo consumption, +50% mag, +1.2 acc, -20% dmg, -1 burst | world drop
-Dahl | Rare | Sloth | Yeah, booze'll do that to ya…. | High damage, low projectile speed. | +70% dmg, -50% proj speed, -50% gravity, +0.2 acc | world drop
-Hyperion | Legendary | Longbow | Ceci n'est pas une sniper rifle! | Increased damage, accuracy, elemental chance, crit and fire rate. Lower   projectile speed. | +45% dmg, +1.5 acc, +0.45 elt chance, +50% crit, +100% fire rate, -50%   proj speed | world drop
-Hyperion | Legendary | Longest Yard | Impressive. | Increased base damage. +100% critical damage. Always 100% accurate. Fixed magazine of 10. +50% bonus damage when airborne. | +20% dmg, +100% crit, 10 mag, 0.8 fire rate, 100 acc | world drop
-Hyperion | Legendary | Patience | Most people overestimate what they can do in one year, and underestimate   what they can do in ten years. | Shoots awfully slow bullets dealing absurd amounts of damage. Lower fire   rate. | +1000% dmg, 0 gravity, 0.25 fire rate, 3 bullet speed, 100 accuracy. | world drop
-Jakobs | Legendary | Amigo Sincero | A true friend can penetrate any barrier. | Extremely high damage. Damage ignores armour. Low fire rate. | -50% fire rate, +150% dmg | world drop
-Jakobs | Rare | Buffalo | Bison Bison had had had had had. Bison Bison Bison shi shi shi. | Increased damage, decreased fire rate. | -0.7 acc, +50% dmg, -50% fire rate | world drop
-Jakobs | Rare | Cobra | Found out about this, I was like, "DAAAMN, I'm bringing that gun   BACK!" | Does 80% bonus explosive splash damage. Increased damage. | -60% fire rate, +26.5% dmg | world drop
-Jakobs | Pearlescent | Godfinger | Such a Cod Finger. | Spawns a new bullet every 0.2 sec up to 9 times with the last one spawning 4. Decreased projectile speed. | +10% dmg, -20% proj speed, +0.6 acc | world drop
-Jakobs | Rare | Plunkett | Make sure they know the first one wasn't an accident. | Critical hits remove bullets directly from your backpack instead of the weapon's magazine. Effect is provided by the grip. | | world drop
+Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot | Part
+-- | -- | -- | -- | -- | -- | -- | --
+Dahl | Legendary | Pitchfork | Mainstream'd! | Fires 5 shots in a horizontal line. Increased accuracy and magazine size. | +1 ammo consumption, +50% mag, +1.2 acc, -20% dmg, -1 burst | world drop | barrel
+Dahl | Rare | Sloth | Yeah, booze'll do that to ya…. | High damage, low projectile speed. | +70% dmg, -50% proj speed, -50% gravity, +0.2 acc | world drop | barrel
+Hyperion | Legendary | Longbow | Ceci n'est pas une sniper rifle! | Increased damage, accuracy, elemental chance, crit and fire rate. Lower   projectile speed. | +45% dmg, +1.5 acc, +0.45 elt chance, +50% crit, +100% fire rate, -50%   proj speed | world drop | barrel
+Hyperion | Legendary | Longest Yard | Impressive. | Increased base damage. +100% critical damage. Always 100% accurate. Fixed magazine of 10. +50% bonus damage when airborne. | +20% dmg, +100% crit, 10 mag, 0.8 fire rate, 100 acc | world drop | barrel
+Hyperion | Legendary | Patience | Most people overestimate what they can do in one year, and underestimate   what they can do in ten years. | Shoots awfully slow bullets dealing absurd amounts of damage. Lower fire   rate. | +1000% dmg, 0 gravity, 0.25 fire rate, 3 bullet speed, 100 accuracy. | world drop | barrel
+Jakobs | Legendary | Amigo Sincero | A true friend can penetrate any barrier. | Extremely high damage. Damage ignores armour. Low fire rate. | -50% fire rate, +150% dmg | world drop | barrel
+Jakobs | Rare | Buffalo | Bison Bison had had had had had. Bison Bison Bison shi shi shi. | Increased damage, decreased fire rate. | -0.7 acc, +50% dmg, -50% fire rate | world drop | barrel
+Jakobs | Rare | Cobra | Found out about this, I was like, "DAAAMN, I'm bringing that gun   BACK!" | Does 80% bonus explosive splash damage. Increased damage. | -60% fire rate, +26.5% dmg | world drop | barrel
+Jakobs | Pearlescent | Godfinger | Such a Cod Finger. | Spawns a new bullet every 0.2 sec up to 9 times with the last one spawning 4. Decreased projectile speed. | +10% dmg, -20% proj speed, +0.6 acc | world drop | barrel
+Jakobs | Rare | Plunkett | Make sure they know the first one wasn't an accident. | Critical hits remove bullets directly from your backpack instead of the weapon's magazine. Effect is provided by the grip. | | world drop | grip
 Jakobs | Legendary | Skullmasher | Makes your brain hurt. | Shoots 5 pellets with lower accuracy. | -65% dmg, +4 pellets, -8% accuracy | world drop
-Maliwan | Rare | Chère-Amie | Je suis enchante, Ou est le bibliotheque? | Heals for 15% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. | +0.15 transfusion, +20% crit | world drop
-Maliwan | Pearlescent | Storm | Tut, Tut, it looks like rain. | Spawns 4 shock orbs around the impact point that deal 4x25% shock damage in a radius around it. Increased damage, elemental damage and splash radius. DoTs stack. Always shock. | +6% dmg, +250% splash radius, +30% elt dmg | world drop
-Maliwan | Legendary | Volcano | Pele humbly requests a sarifice, if it's not too much trouble. | Deals 100% bonus splash damage instead of 50%. Large splash radius.   Longer elemental duration. DoTs stack. Always incendiary. | +3% dmg, +250% splash radius, +30% elt dmg, +50% elt duration. | world drop
-Vladof | Legendary | Lyudmila | Man killer. | Bullets spawn 2 side pellets 120ms after having been fired. Side pellets deal 75% damage. | +8% dmg, +15 acc, +25% crit, +0.001 recoil | world drop
+Maliwan | Rare | Chère-Amie | Je suis enchante, Ou est le bibliotheque? | Heals for 15% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. | +0.15 transfusion, +20% crit | world drop | barrel
+Maliwan | Pearlescent | Storm | Tut, Tut, it looks like rain. | Spawns 4 shock orbs around the impact point that deal 4x25% shock damage in a radius around it. Increased damage, elemental damage and splash radius. DoTs stack. Always shock. | +6% dmg, +250% splash radius, +30% elt dmg | world drop | barrel
+Maliwan | Legendary | Volcano | Pele humbly requests a sarifice, if it's not too much trouble. | Deals 100% bonus splash damage instead of 50%. Large splash radius.   Longer elemental duration. DoTs stack. Always incendiary. | +3% dmg, +250% splash radius, +30% elt dmg, +50% elt duration. | world drop | capacitor
+Vladof | Legendary | Lyudmila | Man killer. | Bullets spawn 2 side pellets 120ms after having been fired. Side pellets deal 75% damage. | +8% dmg, +15 acc, +25% crit, +0.001 recoil | world drop | barrel
 
 
 ## SMGs
 Manufacturer | Rarity | Name | Red text | Effect | Modifiers | Loot
 -- | -- | -- | -- | -- | -- | --
-Bandit | Epic | Bone Shredder | The Lead Wind Blows! | Fires 2 extra bullets at the cost of 2 ammo per shot. Reduced damage and   accuracy. | +2 pellets, +1 ammo consumption, -20% dmg, -15 acc | world drop
-Bandit | Legendary | Slagga | blagaga | High slag chance. Increased pellet count, fire rate, magazine and   elemental chance. Decreased damage and accuracy. Always slag. | +2 pellets, -40% dmg, -15 acc, +14% fire rate, +30% mag, +60% elt chance | world drop
-Dahl | Legendary | Emperor | You know… for him. | Bullets pierce targets. Increased damage and magazine size. Decreased   accuracy and fire rate. | +1 burst, +50% dmg, -2 acc, -20% fire rate, +40% mag | world drop
-Hyperion | Rare | Bane | in Spain, stays mainly on the plain. | Extremely high damage and larger magazine. You hear voices and move   slower when wielding this weapon. | +95% dmg, +50% mag, -8 acc | world drop
-Hyperion | Legendary | Bitch | yup. back. | Increased damage, magazine size and crit. | +15% dmg, +35% mag, +50% crit | world drop
-Hyperion | Rare | Commerce | I have a Soldier, a Siren, two Scooters and a Claptrap. | Bullets pierce targets. Always shock. | -13% reload speed, -5 proj speed, +5% dmg | world drop
-Maliwan | Epic | Bad Touch | When I'm good, I'm very good… | Heals for 2% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always corrosive. | +70% crit, -5% dmg | world drop
-Maliwan | Rare | Chulainn | Riastrad! | Fires slag and shock rounds. Applies slag to the wielder when shooting.   Deals 50% bonus splash damage. | -6% dmg, -12 acc, +20% fire rate, -10% reload speed, +30% mag, +70% elt   chance | world drop
-Maliwan | Epic | Crit | Slippery when wet. | Heals for 2.5% of damage dealt. Increased damage, crit, elemental damage,   magazine size. Has a 12% chance to drop the gun when reloading. Fixed   "Miss Moxxi's" prefix. Always shock. | +50% crit, +30% dmg, +15% elt dmg, +1.5 acc, -20% reload speed, +15% mag | world drop
-Maliwan | Legendary | Emptiness | Goin' around like a revolver, it's been decided how we lose | 1000% damage and guaranteed elemental proc for the last bullet in a clip.   Lower magazine size. | -40% mag | world drop
-Maliwan | Legendary | Endothermic Blaster | Sorry! Sorry, I'm sorry. Sorry. | Flamethrower that pierces targets with high fire rate and damage. Alt fire when crouching shoots high damage icicles (+250%) for 5 ammo with perfect accuracy, +150% bonus crit damage and a 0.8 second windup time. Always cryo. | -2.5 acc, +30% fire rate, +60% dmg, +20% mag, +20% elt chance | world drop
-Maliwan | Epic | Good Touch | …but when I'm bad, I'm better. | Heals for 2.5% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always incendiary. | +70% crit, -5% dmg, +15% elt dmg, -0.6 elt chance | world drop
-Maliwan | Legendary | HellFire | We don't need no water… | Bullets deal 50% bonus splash damage. Increased elemental, magazine,   accuracy, fire rate. DoTs stack. Always incendiary. | +5.25 elt chance, +15% mag, +1.5 acc, +10% elt dmg, +10% fire rate | world drop
-Tediore | Rare | Anarchy | This gun has no red text. | Fires 1 extra bullet with larger spread. Always non-elemental. | -4% dmg, +1 pellet, -20 acc, +30% mag | world drop
-Tediore | Epic | Double Anarchy | I thought the HellFire was OP… | Fires 3 extra bullets with larger spread. Consumes 2 ammo per shot.   Always non-elemental. | -22% dmg, +3 pellets, +1 ammo consumption, -27.5 acc, +50% mag | world drop
+Bandit | Epic | Bone Shredder | The Lead Wind Blows! | Fires 2 extra bullets at the cost of 2 ammo per shot. Reduced damage and   accuracy. | +2 pellets, +1 ammo consumption, -20% dmg, -15 acc | world drop | barrel
+Bandit | Legendary | Slagga | blagaga | High slag chance. Increased pellet count, fire rate, magazine and   elemental chance. Decreased damage and accuracy. Always slag. | +2 pellets, -40% dmg, -15 acc, +14% fire rate, +30% mag, +60% elt chance | world drop | barrel
+Dahl | Legendary | Emperor | You know… for him. | Bullets pierce targets. Increased damage and magazine size. Decreased   accuracy and fire rate. | +1 burst, +50% dmg, -2 acc, -20% fire rate, +40% mag | world drop | barrel
+Hyperion | Rare | Bane | in Spain, stays mainly on the plain. | Extremely high damage and larger magazine. You hear voices and move   slower when wielding this weapon. | +95% dmg, +50% mag, -8 acc | world drop | barrel
+Hyperion | Legendary | Bitch | yup. back. | Increased damage, magazine size and crit. | +15% dmg, +35% mag, +50% crit | world drop | barrel
+Hyperion | Rare | Commerce | I have a Soldier, a Siren, two Scooters and a Claptrap. | Bullets pierce targets. Always shock. | -13% reload speed, -5 proj speed, +5% dmg | world drop | barrel
+Maliwan | Epic | Bad Touch | When I'm good, I'm very good… | Heals for 2% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always corrosive. | +70% crit, -5% dmg | world drop | barrel
+Maliwan | Rare | Chulainn | Riastrad! | Fires slag and shock rounds. Applies slag to the wielder when shooting.   Deals 50% bonus splash damage. | -6% dmg, -12 acc, +20% fire rate, -10% reload speed, +30% mag, +70% elt   chance | world drop | barrel
+Maliwan | Epic | Crit | Slippery when wet. | Heals for 2.5% of damage dealt. Increased damage, crit, elemental damage,   magazine size. Has a 12% chance to drop the gun when reloading. Fixed   "Miss Moxxi's" prefix. Always shock. | +50% crit, +30% dmg, +15% elt dmg, +1.5 acc, -20% reload speed, +15% mag | world drop | grip
+Maliwan | Legendary | Emptiness | Goin' around like a revolver, it's been decided how we lose | 1000% damage and guaranteed elemental proc for the last bullet in a clip.   Lower magazine size. | -40% mag | world drop | barrel
+Maliwan | Legendary | Endothermic Blaster | Sorry! Sorry, I'm sorry. Sorry. | Flamethrower that pierces targets with high fire rate and damage. Alt fire when crouching shoots high damage icicles (+250%) for 5 ammo with perfect accuracy, +150% bonus crit damage and a 0.8 second windup time. Always cryo. | -2.5 acc, +30% fire rate, +60% dmg, +20% mag, +20% elt chance | world drop | barrel
+Maliwan | Epic | Good Touch | …but when I'm bad, I'm better. | Heals for 2.5% of damage dealt. Increased crit damage. Fixed "Miss   Moxxi's" prefix. Always incendiary. | +70% crit, -5% dmg, +15% elt dmg, -0.6 elt chance | world drop | barrel
+Maliwan | Legendary | HellFire | We don't need no water… | Bullets deal 50% bonus splash damage. Increased elemental, magazine,   accuracy, fire rate. DoTs stack. Always incendiary. | +5.25 elt chance, +15% mag, +1.5 acc, +10% elt dmg, +10% fire rate | world drop | capacitor
+Tediore | Rare | Anarchy | This gun has no red text. | Fires 1 extra bullet with larger spread. Always non-elemental. | -4% dmg, +1 pellet, -20 acc, +30% mag | world drop | barrel
+Tediore | Epic | Double Anarchy | I thought the HellFire was OP… | Fires 3 extra bullets with larger spread. Consumes 2 ammo per shot.   Always non-elemental. | -22% dmg, +3 pellets, +1 ammo consumption, -27.5 acc, +50% mag | world drop | barrel
 
 
 ## Rocket Launchers
