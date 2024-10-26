@@ -87,7 +87,7 @@ You can add your behaviour class you made in step 1 to the list of behaviours.
 You can stack effects by adding multiple gun behaviours in that list.
 
 ### 4. Register rarity and unique weapon
-The plugin will pick a random unique gun from the master list of unique guns in [`maliwan.mcbl.weapons.gun.parts.UniqueGunParts`](https://github.com/HannahSchellekens/MCBorderlands/blob/master/src/main/kotlin/maliwan/mcbl/weapons/gun/parts/UniqueGunParts.kt). This files contains a list of unique gun parts for each supported rarity type: `pearlescentParts`, `legendaryParts`, `epicParts` and `rareParts`. Add an entry to the correct list for your new gun. Make sure to put it at a somwhat logical place among the others.
+The plugin will pick a random unique gun from the master list of unique guns in [`maliwan.mcbl.weapons.gun.parts.UniqueGunParts`](https://github.com/HannahSchellekens/MCBorderlands/blob/master/src/main/kotlin/maliwan/mcbl/weapons/gun/parts/UniqueGunParts.kt). This file contains a list of unique gun parts for each supported rarity type: `pearlescentParts`, `legendaryParts`, `epicParts` and `rareParts`. Add an entry to the correct list for your new gun. Make sure to put it at a somwhat logical place among the others.
 
 For our example (in `rareParts`):
 ```kotlin
