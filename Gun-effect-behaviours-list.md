@@ -21,6 +21,7 @@ PostBulletBounceBehaviour | Add functionality for after a bullet bounces.
 PostBulletLandBehaviour | Adds behaviour to bullets landing, after the regular processing.
 PostGenerationBehaviour | Adds behaviour for after the gun has been generated. This behaviour is used by almost all gun behaviour to modify the base stats of the gun.
 PostGunShotBehaviour | Adds behaviour for just after a gun is shot.
+PostKillBehaviour | Adds behaviour after a weapon kills an entity. The damage type can sometimes trigger multiple times with the melee damage being extra. This is a bug.
 PreBulletLandBehaviour | Adds a preprocessor for bullets after they have just landed, but before damage calculations and effects.
 PreGunShotBehaviour | Adds behaviour for just before a gun is shot.
 RedTextProvider | Provides red flavour text for the weapon card.
