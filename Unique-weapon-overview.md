@@ -1,4 +1,4 @@
-Browse the list of 107 implemented unique weapons:
+Browse the list of 109 implemented unique weapons:
 
 - [Pistols](#pistols)
 - [Shotguns](#shotguns)
@@ -36,6 +36,7 @@ Jakobs | Rare | Rex | Basically, it's a big gun. | Very high base damage, bonus 
 Jakobs | Pearlescent | Unforgiven | It's a helluva thing... | High damage and +75% bonus crit. | +35% dmg, +75% crit, +0.01 acc | world drop | accessory
 Maliwan | Legendary | Defiler | Give Sick | High damage, crit and elemental. DoTs stack. Always corrosive. | +32% dmg, +100% crit, /1.8 mag, +0.05 elt chance, +10% elt dmg, +50%   splash radius | world drop | capacitor
 Maliwan | Legendary | Hellshock | I had not thought death had undone so many. | Bullets switch between shock and incendiary after bouncing. Shoots 2   bullets for the cost of 1. Always Incendiary. | +1 pellet, +80% mag, -5% acc | world drop | barrel
+Maliwan | Legendary | Infection | Itchy. Tasty. | Greatly increased damage over time and lower direct damage. DoTs stack. Deals 80% splash damage. Always corrosive. | +15% mag size, +50% elt chance, +10% gravity | world drop | barrel
 Maliwan | Rare | Rubi | Whenever I'm caught between two evils, I take the one I've never tried. | Heals for 12% of damage dealt. Fixed "Miss Moxxi's" prefix. | +0.12 transfusion, -5% dmg | world drop | barrel
 Maliwan | Legendary | Thunderball Fists | I can have such a thing? | Shots produce electrical orbs that flare upward and detonate. Always   shock. | +10% dmg, +30% mag, +6% elt dmg, +50% elt duration, +15% elt chance | world drop | barrel
 Maliwan | Rare | Wanderlust | You never know until you go. | Increased damage. Extremely low accuracy. Fired projectiles home onto enemies and explode   while bouncing off solid surfaces. | +30% dmg, +30% mag, -60% proj speed, +20% elt chance, 5 homing distance, 50 homing   radius, 2 bounces | world drop | barrel
